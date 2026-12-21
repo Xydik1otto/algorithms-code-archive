@@ -4,7 +4,7 @@
       "full_name": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
       "desc": "All Algorithms implemented in Python",
-      "stars": 226811,
+      "stars": 226889,
       "lang": "Python",
       "topics": [
         "algorithm",
@@ -22,7 +22,7 @@
       "full_name": "TheAlgorithms/Java",
       "url": "https://github.com/TheAlgorithms/Java",
       "desc": "All Algorithms implemented in Java",
-      "stars": 67485,
+      "stars": 67617,
       "lang": "Java",
       "topics": [
         "algorithm",
@@ -32,7 +32,7 @@
         "data-structures",
         "hacktoberfest"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Sorting"
     },
@@ -40,7 +40,7 @@
       "full_name": "TheAlgorithms/JavaScript",
       "url": "https://github.com/TheAlgorithms/JavaScript",
       "desc": "Algorithms and Data Structures implemented in JavaScript for beginners, following best practices.",
-      "stars": 34287,
+      "stars": 34280,
       "lang": "JavaScript",
       "topics": [
         "algorithm",
@@ -58,7 +58,7 @@
       "full_name": "williamfiset/algorithms",
       "url": "https://github.com/williamfiset/algorithms",
       "desc": "A collection of algorithms and data structures",
-      "stars": 18923,
+      "stars": 18925,
       "lang": "Java",
       "topics": [
         "adjacency",
@@ -76,7 +76,7 @@
       "full_name": "TheAlgorithms/Go",
       "url": "https://github.com/TheAlgorithms/Go",
       "desc": "Algorithms and Data Structures implemented in Go for beginners, following best practices.",
-      "stars": 18299,
+      "stars": 18310,
       "lang": "Go",
       "topics": [
         "algorithms",
@@ -94,7 +94,7 @@
       "full_name": "OpenGenus/cosmos",
       "url": "https://github.com/OpenGenus/cosmos",
       "desc": "World's largest Contributor driven code dataset | Used in Quark Search Engine, @OpenGenus IQ, OpenGenus Visual Project",
-      "stars": 13750,
+      "stars": 13754,
       "lang": "C++",
       "topics": [
         "algorithm",
@@ -148,7 +148,7 @@
       "full_name": "hustcc/JS-Sorting-Algorithm",
       "url": "https://github.com/hustcc/JS-Sorting-Algorithm",
       "desc": "一本关于排序算法的 GitBook 在线书籍 《十大经典排序算法》，多语言实现。",
-      "stars": 5188,
+      "stars": 5186,
       "lang": "Java",
       "topics": [
         "algorithm",
@@ -166,7 +166,7 @@
       "full_name": "loiane/javascript-datastructures-algorithms",
       "url": "https://github.com/loiane/javascript-datastructures-algorithms",
       "desc": ":books: collection of JavaScript and TypeScript data structures and algorithms for education purposes. Source code bundle of JavaScript algorithms and data structures book",
-      "stars": 4893,
+      "stars": 4891,
       "lang": "TypeScript",
       "topics": [
         "algorithm",
@@ -176,7 +176,7 @@
         "deque",
         "dictionary"
       ],
-      "pushed": "2026-12-06",
+      "pushed": "2026-12-15",
       "archived": false,
       "task": "Sorting"
     },
@@ -184,7 +184,7 @@
       "full_name": "ashvardanian/StringZilla",
       "url": "https://github.com/ashvardanian/StringZilla",
       "desc": "SIMD, SWAR & GPU kernels for strings: search, hashing, sorting, edit distances, UTF-8 segmentation & ciphers for C, C++, CUDA, Python, Rust, Go, Swift, JS, C# & Java 🦖",
-      "stars": 3608,
+      "stars": 3609,
       "lang": "C",
       "topics": [
         "dataset",
@@ -194,7 +194,7 @@
         "hashing",
         "information-retrieval"
       ],
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-20",
       "archived": false,
       "task": "Sorting"
     },
@@ -220,7 +220,7 @@
       "full_name": "KeKe-Li/data-structures-questions",
       "url": "https://github.com/KeKe-Li/data-structures-questions",
       "desc": "golang sorting algorithm and data construction.",
-      "stars": 1865,
+      "stars": 1864,
       "lang": null,
       "topics": [
         "algorithm",
@@ -250,7 +250,7 @@
       "full_name": "orlp/glidesort",
       "url": "https://github.com/orlp/glidesort",
       "desc": "A Rust implementation of Glidesort, my stable adaptive quicksort/mergesort hybrid sorting algorithm. ",
-      "stars": 1659,
+      "stars": 1660,
       "lang": "Rust",
       "topics": [],
       "pushed": "2023-02-07",
@@ -261,7 +261,7 @@
       "full_name": "mossr/BeautifulAlgorithms.jl",
       "url": "https://github.com/mossr/BeautifulAlgorithms.jl",
       "desc": "Concise and beautiful algorithms written in Julia",
-      "stars": 1430,
+      "stars": 1431,
       "lang": "Julia",
       "topics": [
         "algorithms",
@@ -308,7 +308,7 @@
       "full_name": "bingmann/sound-of-sorting",
       "url": "https://github.com/bingmann/sound-of-sorting",
       "desc": "The Sound of Sorting - \"Audibilization\" and Visualization of Sorting Algorithms",
-      "stars": 917,
+      "stars": 918,
       "lang": "C++",
       "topics": [],
       "pushed": "2024-12-22",
@@ -319,7 +319,7 @@
       "full_name": "nishant-Tiwari24/data-structures-algorithms",
       "url": "https://github.com/nishant-Tiwari24/data-structures-algorithms",
       "desc": "Data structures and algorithms in C++, topic by topic: arrays, binary search, trees, bit manipulation, DP and more.",
-      "stars": 791,
+      "stars": 792,
       "lang": "C++",
       "topics": [
         "algorithms",
@@ -355,7 +355,7 @@
       "full_name": "mszula/visual-sorting",
       "url": "https://github.com/mszula/visual-sorting",
       "desc": "🔮 🔈 Visual Sorting (aka \"The Sound Of Sorting\") is a tool that provides a visualization of sorting algorithms, accompanied by an auditory experience. ",
-      "stars": 706,
+      "stars": 705,
       "lang": "Svelte",
       "topics": [
         "bitonic-sort",
@@ -412,7 +412,7 @@
       "full_name": "w0rthy/ArrayVisualizer",
       "url": "https://github.com/w0rthy/ArrayVisualizer",
       "desc": "Sorting Visualizer with 6 different views and 14 included sorting algorithms",
-      "stars": 537,
+      "stars": 536,
       "lang": "Java",
       "topics": [],
       "pushed": "2023-04-12",
@@ -465,7 +465,7 @@
         "electrophysiology",
         "python"
       ],
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-20",
       "archived": false,
       "task": "Sorting"
     },
@@ -473,7 +473,7 @@
       "full_name": "zszszszsz/.config",
       "url": "https://github.com/zszszszsz/.config",
       "desc": "# # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CONFIG_TARGET_sunxi is not set # CONFIG_TARGET_apm821xx is not set # CONFIG_TARGET_ath25 is not set CON",
-      "stars": 374,
+      "stars": 380,
       "lang": "Shell",
       "topics": [],
       "pushed": "2023-10-05",
@@ -486,7 +486,7 @@
       "full_name": "trekhleb/javascript-algorithms",
       "url": "https://github.com/trekhleb/javascript-algorithms",
       "desc": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196768,
+      "stars": 196760,
       "lang": "JavaScript",
       "topics": [
         "algorithm",
@@ -504,7 +504,7 @@
       "full_name": "krahets/hello-algo",
       "url": "https://github.com/krahets/hello-algo",
       "desc": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
-      "stars": 133262,
+      "stars": 133463,
       "lang": "Python",
       "topics": [
         "algo",
@@ -514,7 +514,25 @@
         "data-structure",
         "data-structures"
       ],
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-17",
+      "archived": false,
+      "task": "Data structures"
+    },
+    {
+      "full_name": "Light-City/CPlusPlusThings",
+      "url": "https://github.com/Light-City/CPlusPlusThings",
+      "desc": "C++那些事 (Stories About C++) — Systematic Modern C++11/14/17/20/23, GCC STL Internals, Concurrency, Idioms & Interview Guide (7 Languages)",
+      "stars": 43659,
+      "lang": "C++",
+      "topics": [
+        "concurrency",
+        "cplusplus",
+        "cpp",
+        "cpp-tutorial",
+        "cpp11",
+        "cpp14"
+      ],
+      "pushed": "2026-12-20",
       "archived": false,
       "task": "Data structures"
     },
@@ -522,7 +540,7 @@
       "full_name": "TheAlgorithms/C-Plus-Plus",
       "url": "https://github.com/TheAlgorithms/C-Plus-Plus",
       "desc": "Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes.",
-      "stars": 34973,
+      "stars": 34990,
       "lang": "C++",
       "topics": [
         "algorithm",
@@ -532,7 +550,7 @@
         "computer-science",
         "cpp"
       ],
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Data structures"
     },
@@ -540,7 +558,7 @@
       "full_name": "apify/crawlee-python",
       "url": "https://github.com/apify/crawlee-python",
       "desc": "Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract structured data with LLMs via Pydantic AI, or control the browser in natural language with Stagehand. Works with Beauti",
-      "stars": 9723,
+      "stars": 9732,
       "lang": "Python",
       "topics": [
         "apify",
@@ -550,7 +568,7 @@
         "crawling",
         "headless"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Data structures"
     },
@@ -558,7 +576,7 @@
       "full_name": "petgraph/petgraph",
       "url": "https://github.com/petgraph/petgraph",
       "desc": "Graph data structure library for Rust.",
-      "stars": 4080,
+      "stars": 4090,
       "lang": "Rust",
       "topics": [
         "graph-algorithms",
@@ -572,7 +590,7 @@
       "full_name": "ShahjalalShohag/code-library",
       "url": "https://github.com/ShahjalalShohag/code-library",
       "desc": "Templates, algorithms and data structures implemented and collected for programming contests.",
-      "stars": 3787,
+      "stars": 3790,
       "lang": "C++",
       "topics": [
         "algorithms",
@@ -590,7 +608,7 @@
       "full_name": "fragglet/c-algorithms",
       "url": "https://github.com/fragglet/c-algorithms",
       "desc": "A library of common data structures and algorithms written in C.",
-      "stars": 3627,
+      "stars": 3629,
       "lang": "C",
       "topics": [
         "algorithm",
@@ -618,7 +636,7 @@
       "full_name": "arximboldi/immer",
       "url": "https://github.com/arximboldi/immer",
       "desc": "Postmodern immutable and persistent data structures for C++ — value semantics at scale",
-      "stars": 2884,
+      "stars": 2886,
       "lang": "C++",
       "topics": [
         "cpp14",
@@ -628,7 +646,7 @@
         "modern-cpp",
         "persistent"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Persistent"
     },
@@ -636,14 +654,14 @@
       "full_name": "bits-and-blooms/bloom",
       "url": "https://github.com/bits-and-blooms/bloom",
       "desc": "Go package implementing Bloom filters, used by many important systems",
-      "stars": 2840,
+      "stars": 2837,
       "lang": "Go",
       "topics": [
         "bloom",
         "bloom-filters",
         "go"
       ],
-      "pushed": "2026-11-19",
+      "pushed": "2026-12-20",
       "archived": false,
       "task": "Probabilistic"
     },
@@ -651,7 +669,7 @@
       "full_name": "tobgu/pyrsistent",
       "url": "https://github.com/tobgu/pyrsistent",
       "desc": "Persistent/Immutable/Functional data structures for Python",
-      "stars": 2197,
+      "stars": 2194,
       "lang": "Python",
       "topics": [
         "datastructures",
@@ -667,7 +685,7 @@
       "full_name": "orium/rpds",
       "url": "https://github.com/orium/rpds",
       "desc": "Rust persistent data structures",
-      "stars": 1799,
+      "stars": 1800,
       "lang": "Rust",
       "topics": [
         "data-structure",
@@ -728,7 +746,7 @@
       "full_name": "irfansharif/cfilter",
       "url": "https://github.com/irfansharif/cfilter",
       "desc": "Cuckoo Filter implementation in Go, better than Bloom Filters (unmaintained)",
-      "stars": 751,
+      "stars": 750,
       "lang": "Go",
       "topics": [
         "bloom-filter",
@@ -757,7 +775,7 @@
       "full_name": "networkx/networkx",
       "url": "https://github.com/networkx/networkx",
       "desc": "Network Analysis in Python",
-      "stars": 17460,
+      "stars": 17479,
       "lang": "Python",
       "topics": [
         "complex-networks",
@@ -767,7 +785,7 @@
         "graph-theory",
         "graph-visualization"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Graphs"
     },
@@ -775,7 +793,7 @@
       "full_name": "cytoscape/cytoscape.js",
       "url": "https://github.com/cytoscape/cytoscape.js",
       "desc": "Graph theory (network) library for visualisation and analysis",
-      "stars": 11335,
+      "stars": 11342,
       "lang": "JavaScript",
       "topics": [
         "analysis",
@@ -793,7 +811,7 @@
       "full_name": "memgraph/memgraph",
       "url": "https://github.com/memgraph/memgraph",
       "desc": "High-performance open-source in-memory graph database for GraphRAG, AI memory, agentic AI, and real-time graph analytics. Cypher-compatible, built in C++.",
-      "stars": 4703,
+      "stars": 4713,
       "lang": "C++",
       "topics": [
         "ai",
@@ -803,7 +821,7 @@
         "cypher",
         "enterprise-context"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Graphs"
     },
@@ -811,7 +829,7 @@
       "full_name": "graphif/project-graph",
       "url": "https://github.com/graphif/project-graph",
       "desc": "A node-based visual tool for organizing thoughts and notes in a non-linear way.",
-      "stars": 4592,
+      "stars": 4604,
       "lang": "TypeScript",
       "topics": [
         "canvas",
@@ -821,7 +839,7 @@
         "graph-algorithms",
         "project-graph"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Graphs"
     },
@@ -829,7 +847,7 @@
       "full_name": "purpleidea/mgmt",
       "url": "https://github.com/purpleidea/mgmt",
       "desc": "Next generation distributed, event-driven, parallel config management!",
-      "stars": 4365,
+      "stars": 4366,
       "lang": "Go",
       "topics": [
         "choreography",
@@ -847,7 +865,7 @@
       "full_name": "briatte/awesome-network-analysis",
       "url": "https://github.com/briatte/awesome-network-analysis",
       "desc": "A curated list of awesome network analysis resources.",
-      "stars": 4165,
+      "stars": 4167,
       "lang": "R",
       "topics": [
         "awesome",
@@ -865,7 +883,7 @@
       "full_name": "cozodb/cozo",
       "url": "https://github.com/cozodb/cozo",
       "desc": "A transactional, relational-graph-vector database that uses Datalog for query. The hippocampus for AI!",
-      "stars": 4160,
+      "stars": 4163,
       "lang": "Rust",
       "topics": [
         "client-server",
@@ -901,7 +919,7 @@
       "full_name": "alibaba/Alink",
       "url": "https://github.com/alibaba/Alink",
       "desc": "Alink is the Machine Learning algorithm platform based on Flink, developed by the PAI team of Alibaba computing platform. ",
-      "stars": 3611,
+      "stars": 3610,
       "lang": "Java",
       "topics": [
         "apriori",
@@ -919,7 +937,7 @@
       "full_name": "zjhellofss/KuiperInfer",
       "url": "https://github.com/zjhellofss/KuiperInfer",
       "desc": "校招、秋招、春招、实习好项目！带你从零实现一个高性能的深度学习推理库，支持大模型 llama2 、Unet、Yolov5、Resnet等模型的推理。Implement a high-performance deep learning inference library step by step",
-      "stars": 3537,
+      "stars": 3538,
       "lang": "C++",
       "topics": [
         "caffe",
@@ -973,7 +991,7 @@
       "full_name": "lkarlslund/Adalanche",
       "url": "https://github.com/lkarlslund/Adalanche",
       "desc": "Attack Graph Visualizer and Explorer (Active Directory) ...Who's *really* Domain Admin?",
-      "stars": 2233,
+      "stars": 2235,
       "lang": "Go",
       "topics": [
         "acl",
@@ -983,7 +1001,7 @@
         "ad-audit",
         "blueteam"
       ],
-      "pushed": "2026-10-29",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Graph theory"
     },
@@ -991,7 +1009,7 @@
       "full_name": "igraph/igraph",
       "url": "https://github.com/igraph/igraph",
       "desc": "Library for the analysis of networks",
-      "stars": 2031,
+      "stars": 2034,
       "lang": "C",
       "topics": [
         "c",
@@ -1001,7 +1019,7 @@
         "mathematics",
         "network-analysis"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Graph theory"
     },
@@ -1009,7 +1027,7 @@
       "full_name": "mrpandey/d3graphTheory",
       "url": "https://github.com/mrpandey/d3graphTheory",
       "desc": ":boom: Interactive and colorful :art: graph theory tutorials made using d3.js :zap:",
-      "stars": 1855,
+      "stars": 1853,
       "lang": "JavaScript",
       "topics": [
         "algorithms",
@@ -1027,7 +1045,7 @@
       "full_name": "chynl/snake",
       "url": "https://github.com/chynl/snake",
       "desc": "Playing the game of snake with AI.",
-      "stars": 1802,
+      "stars": 1803,
       "lang": "Python",
       "topics": [
         "ai",
@@ -1067,7 +1085,7 @@
       "full_name": "libtcod/libtcod",
       "url": "https://github.com/libtcod/libtcod",
       "desc": "A collection of tools and algorithms for developing traditional roguelikes.  Such as field-of-view, pathfinding, and a tile-based terminal emulator.",
-      "stars": 1251,
+      "stars": 1253,
       "lang": "C",
       "topics": [
         "c-library",
@@ -1077,7 +1095,7 @@
         "field-of-view",
         "fov-algorithms"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Pathfinding"
     },
@@ -1110,7 +1128,7 @@
         "hacktoberfest",
         "neo4j"
       ],
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Graphs"
     },
@@ -1164,7 +1182,7 @@
         "cpp-library",
         "cpp17"
       ],
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Graphs"
     },
@@ -1172,7 +1190,7 @@
       "full_name": "mburst/dijkstras-algorithm",
       "url": "https://github.com/mburst/dijkstras-algorithm",
       "desc": "Implementations of Dijkstra's shortest path algorithm in different languages",
-      "stars": 550,
+      "stars": 551,
       "lang": "Java",
       "topics": [],
       "pushed": "2026-01-05",
@@ -1212,7 +1230,7 @@
       "full_name": "Habrador/Self-driving-vehicle",
       "url": "https://github.com/Habrador/Self-driving-vehicle",
       "desc": "Simulation of path planning for self-driving vehicles in Unity. This is also an implementation of the Hybrid A* pathfinding algorithm which is useful if you are interested in pathfinding for vehicles.",
-      "stars": 466,
+      "stars": 467,
       "lang": "C#",
       "topics": [
         "a-star",
@@ -1248,7 +1266,7 @@
       "full_name": "bobluppes/graaf",
       "url": "https://github.com/bobluppes/graaf",
       "desc": "A general-purpose lightweight C++ graph library",
-      "stars": 426,
+      "stars": 428,
       "lang": "C++",
       "topics": [
         "algorithm",
@@ -1258,7 +1276,7 @@
         "cpp",
         "cpp-library"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-16",
       "archived": false,
       "task": "Graphs"
     }
@@ -1268,7 +1286,7 @@
       "full_name": "BurntSushi/aho-corasick",
       "url": "https://github.com/BurntSushi/aho-corasick",
       "desc": "A fast implementation of Aho-Corasick in Rust.",
-      "stars": 1319,
+      "stars": 1324,
       "lang": "Rust",
       "topics": [
         "aho-corasick",
@@ -1285,7 +1303,7 @@
       "full_name": "WojciechMula/pyahocorasick",
       "url": "https://github.com/WojciechMula/pyahocorasick",
       "desc": "Python module (C extension and plain python) implementing Aho-Corasick algorithm",
-      "stars": 1140,
+      "stars": 1143,
       "lang": "C",
       "topics": [
         "aho-corasick",
@@ -1329,7 +1347,7 @@
       "full_name": "xdrop/fuzzywuzzy",
       "url": "https://github.com/xdrop/fuzzywuzzy",
       "desc": "Java fuzzy string matching implementation of the well known Python's fuzzywuzzy algorithm. Fuzzy search for Java",
-      "stars": 868,
+      "stars": 869,
       "lang": "Java",
       "topics": [
         "fuzzy-matching",
@@ -1380,7 +1398,7 @@
       "full_name": "hbollon/go-edlib",
       "url": "https://github.com/hbollon/go-edlib",
       "desc": "📚 String comparison and edit distance algorithms library, featuring : Levenshtein, LCS, Hamming, Damerau levenshtein (OSA and Adjacent transpositions algorithms), Jaro-Winkler, Cosine, etc...",
-      "stars": 616,
+      "stars": 617,
       "lang": "Go",
       "topics": [
         "algorithms",
@@ -1398,7 +1416,7 @@
       "full_name": "Martinsos/edlib",
       "url": "https://github.com/Martinsos/edlib",
       "desc": "Lightweight, super fast C/C++ (& Python) library for sequence alignment using edit (Levenshtein) distance.",
-      "stars": 614,
+      "stars": 613,
       "lang": "C++",
       "topics": [
         "alignment-path",
@@ -1432,7 +1450,7 @@
       "full_name": "life4/textdistance.rs",
       "url": "https://github.com/life4/textdistance.rs",
       "desc": "🦀📏 Rust library to compare strings (or any sequences). 25+ algorithms, pure Rust, common interface, Unicode support.",
-      "stars": 302,
+      "stars": 303,
       "lang": "Rust",
       "topics": [
         "damerau-levenshtein",
@@ -1461,7 +1479,7 @@
       "full_name": "daac-tools/daachorse",
       "url": "https://github.com/daac-tools/daachorse",
       "desc": "🐎 A fast implementation of the Aho-Corasick algorithm using the compact double-array data structure in Rust.",
-      "stars": 289,
+      "stars": 290,
       "lang": "Rust",
       "topics": [
         "aho-corasick",
@@ -1479,7 +1497,7 @@
       "full_name": "ZhelinCheng/word-guard",
       "url": "https://github.com/ZhelinCheng/word-guard",
       "desc": "基于Aho–Corasick算法，更轻巧的JavaScript敏感词过滤库，更好的容错性，适用Node及浏览器环境。🚀",
-      "stars": 264,
+      "stars": 263,
       "lang": "TypeScript",
       "topics": [
         "filter",
@@ -1502,7 +1520,7 @@
         "python",
         "rust"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "String matching"
     },
@@ -1510,7 +1528,7 @@
       "full_name": "kaidul/Data_Structure_and_Algorithms_Library",
       "url": "https://github.com/kaidul/Data_Structure_and_Algorithms_Library",
       "desc": "A collection of classical algorithms and data-structures implementation in C++ for coding interview and competitive programming",
-      "stars": 197,
+      "stars": 198,
       "lang": "C++",
       "topics": [
         "algorithm",
@@ -1640,7 +1658,7 @@
         "spelling-correction",
         "typescript"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Edit distance"
     },
@@ -1648,7 +1666,7 @@
       "full_name": "jserv/cregex",
       "url": "https://github.com/jserv/cregex",
       "desc": "A small implementation of regular expression matching engine in C",
-      "stars": 101,
+      "stars": 102,
       "lang": "C",
       "topics": [
         "regex",
@@ -1725,14 +1743,14 @@
       "full_name": "lz4/lz4",
       "url": "https://github.com/lz4/lz4",
       "desc": "Extremely Fast Compression algorithm",
-      "stars": 12978,
+      "stars": 12980,
       "lang": "C",
       "topics": [
         "c",
         "compression",
         "lz4"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Compression"
     },
@@ -1740,7 +1758,7 @@
       "full_name": "zeux/meshoptimizer",
       "url": "https://github.com/zeux/meshoptimizer",
       "desc": "Mesh optimization library that makes meshes smaller and faster to render",
-      "stars": 9506,
+      "stars": 9591,
       "lang": "C++",
       "topics": [
         "compression",
@@ -1768,8 +1786,8 @@
     {
       "full_name": "hellobertrand/zxc",
       "url": "https://github.com/hellobertrand/zxc",
-      "desc": "Lossless compression C library built for ultra-fast decode. Faster than LZ4 (+30% to 125%+; best on ARM64), at a better ratio. Official Rust, Python, Node.js, Go and WASM bindings. Write-once/read-many, with optional see",
-      "stars": 554,
+      "desc": "Lossless compression C library built for ultra-fast decode. Faster than LZ4 (+30% to 130%+; best on ARM64), at a better ratio. Official Rust, Python, Node.js, Go and WASM bindings. Write-once/read-many, with optional see",
+      "stars": 557,
       "lang": "C",
       "topics": [
         "arm64",
@@ -1779,7 +1797,7 @@
         "data-compression",
         "decompression"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Compression"
     },
@@ -1805,7 +1823,7 @@
       "full_name": "rygorous/ryg_rans",
       "url": "https://github.com/rygorous/ryg_rans",
       "desc": "Simple rANS encoder/decoder (arithmetic coding-ish entropy coder).",
-      "stars": 373,
+      "stars": 375,
       "lang": "C++",
       "topics": [],
       "pushed": "2022-11-21",
@@ -1834,7 +1852,7 @@
       "full_name": "fab-jul/torchac",
       "url": "https://github.com/fab-jul/torchac",
       "desc": "Entropy coding / arithmetic coding for PyTorch",
-      "stars": 271,
+      "stars": 270,
       "lang": "Python",
       "topics": [
         "arithmetic-coding",
@@ -1859,7 +1877,7 @@
       "full_name": "bhrigu123/huffman-coding",
       "url": "https://github.com/bhrigu123/huffman-coding",
       "desc": "Python Implementaion of Huffman Coding - compression and decompression",
-      "stars": 127,
+      "stars": 128,
       "lang": "Python",
       "topics": [],
       "pushed": "2024-11-12",
@@ -1906,7 +1924,7 @@
       "full_name": "openssl/openssl",
       "url": "https://github.com/openssl/openssl",
       "desc": "General purpose TLS and crypto library",
-      "stars": 31718,
+      "stars": 31758,
       "lang": "C",
       "topics": [
         "cryptography",
@@ -1916,7 +1934,7 @@
         "ssl",
         "tls"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Crypto"
     },
@@ -1924,7 +1942,7 @@
       "full_name": "jedisct1/libsodium",
       "url": "https://github.com/jedisct1/libsodium",
       "desc": "A modern, portable, easy to use crypto library.",
-      "stars": 14121,
+      "stars": 14129,
       "lang": "C",
       "topics": [
         "c",
@@ -1932,7 +1950,7 @@
         "cryptography",
         "zig-package"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Crypto"
     },
@@ -1940,7 +1958,7 @@
       "full_name": "krzyzanowskim/CryptoSwift",
       "url": "https://github.com/krzyzanowskim/CryptoSwift",
       "desc": "CryptoSwift is a growing collection of standard and secure cryptographic algorithms implemented in Swift",
-      "stars": 10581,
+      "stars": 10580,
       "lang": "Swift",
       "topics": [
         "aes",
@@ -1958,7 +1976,7 @@
       "full_name": "Mbed-TLS/mbedtls",
       "url": "https://github.com/Mbed-TLS/mbedtls",
       "desc": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
-      "stars": 7124,
+      "stars": 7133,
       "lang": "C",
       "topics": [
         "crypto",
@@ -1967,7 +1985,7 @@
         "ssl",
         "tls"
       ],
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Crypto"
     },
@@ -1975,7 +1993,7 @@
       "full_name": "BLAKE3-team/BLAKE3",
       "url": "https://github.com/BLAKE3-team/BLAKE3",
       "desc": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
-      "stars": 6576,
+      "stars": 6583,
       "lang": "Assembly",
       "topics": [],
       "pushed": "2026-12-01",
@@ -1986,14 +2004,14 @@
       "full_name": "weidai11/cryptopp",
       "url": "https://github.com/weidai11/cryptopp",
       "desc": "free C++ class library of cryptographic schemes",
-      "stars": 5527,
+      "stars": 5534,
       "lang": "C++",
       "topics": [
         "c-plus-plus",
         "crypto",
         "cryptography"
       ],
-      "pushed": "2026-10-02",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Crypto"
     },
@@ -2001,10 +2019,10 @@
       "full_name": "golang/crypto",
       "url": "https://github.com/golang/crypto",
       "desc": "[mirror] Go supplementary cryptography libraries",
-      "stars": 3368,
+      "stars": 3365,
       "lang": "Go",
       "topics": [],
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-16",
       "archived": false,
       "task": "Crypto"
     },
@@ -2012,7 +2030,7 @@
       "full_name": "Legrandin/pycryptodome",
       "url": "https://github.com/Legrandin/pycryptodome",
       "desc": "Self-contained cryptographic library for Python, classical and post-quantum",
-      "stars": 3303,
+      "stars": 3307,
       "lang": "Python",
       "topics": [
         "cryptography",
@@ -2022,7 +2040,7 @@
         "post-quantum",
         "pqc"
       ],
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Crypto"
     },
@@ -2030,7 +2048,7 @@
       "full_name": "open-quantum-safe/liboqs",
       "url": "https://github.com/open-quantum-safe/liboqs",
       "desc": "C library for prototyping and experimenting with quantum-resistant cryptography",
-      "stars": 3245,
+      "stars": 3265,
       "lang": "C",
       "topics": [
         "cryptography",
@@ -2038,7 +2056,7 @@
         "lattice-based-crypto",
         "post-quantum-cryptography"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-20",
       "archived": false,
       "task": "Crypto"
     },
@@ -2046,7 +2064,7 @@
       "full_name": "bcgit/bc-csharp",
       "url": "https://github.com/bcgit/bc-csharp",
       "desc": "BouncyCastle.NET Cryptography Library (Mirror)",
-      "stars": 1936,
+      "stars": 1937,
       "lang": "C#",
       "topics": [
         "bouncycastle",
@@ -2056,7 +2074,7 @@
         "open-source",
         "openpgp"
       ],
-      "pushed": "2026-12-05",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Crypto"
     },
@@ -2064,7 +2082,7 @@
       "full_name": "paulmillr/noble-hashes",
       "url": "https://github.com/paulmillr/noble-hashes",
       "desc": "Audited & minimal JS implementation of hash functions, MACs and KDFs.",
-      "stars": 957,
+      "stars": 960,
       "lang": "TypeScript",
       "topics": [
         "argon2",
@@ -2074,7 +2092,7 @@
         "cryptography",
         "hash"
       ],
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Hashing"
     },
@@ -2117,7 +2135,7 @@
       "full_name": "Password4j/password4j",
       "url": "https://github.com/Password4j/password4j",
       "desc": "Java cryptographic library that supports Argon2, bcrypt, scrypt and PBKDF2 aimed to protect passwords in databases. Easy to use by design, highly customizable, secure and portable. All the implementations follow the stan",
-      "stars": 445,
+      "stars": 446,
       "lang": "Java",
       "topics": [
         "argon2",
@@ -2160,7 +2178,7 @@
       "full_name": "secworks/sha256",
       "url": "https://github.com/secworks/sha256",
       "desc": "Hardware implementation of the SHA-256 cryptographic hash function",
-      "stars": 400,
+      "stars": 401,
       "lang": "Verilog",
       "topics": [],
       "pushed": "2026-12-09",
@@ -2229,7 +2247,7 @@
       "full_name": "gonum/gonum",
       "url": "https://github.com/gonum/gonum",
       "desc": "Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more",
-      "stars": 8466,
+      "stars": 8463,
       "lang": "Go",
       "topics": [
         "data-analysis",
@@ -2239,7 +2257,7 @@
         "matrix",
         "scientific-computing"
       ],
-      "pushed": "2026-11-17",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Numerics"
     },
@@ -2247,7 +2265,7 @@
       "full_name": "MikeMcl/bignumber.js",
       "url": "https://github.com/MikeMcl/bignumber.js",
       "desc": "A JavaScript library for arbitrary-precision decimal and non-decimal arithmetic ",
-      "stars": 7018,
+      "stars": 7017,
       "lang": "JavaScript",
       "topics": [
         "arbitrary-precision",
@@ -2264,7 +2282,7 @@
       "full_name": "stdlib-js/stdlib",
       "url": "https://github.com/stdlib-js/stdlib",
       "desc": "✨ The fundamental numerical library for JavaScript and TypeScript. ✨                    ⭐️ Star to support our work!",
-      "stars": 6051,
+      "stars": 6059,
       "lang": "JavaScript",
       "topics": [
         "javascript",
@@ -2274,7 +2292,7 @@
         "mathematics",
         "node"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Numerics"
     },
@@ -2282,7 +2300,7 @@
       "full_name": "toji/gl-matrix",
       "url": "https://github.com/toji/gl-matrix",
       "desc": "Javascript Matrix and Vector library for High Performance WebGL apps",
-      "stars": 5709,
+      "stars": 5711,
       "lang": "JavaScript",
       "topics": [],
       "pushed": "2026-07-13",
@@ -2293,7 +2311,7 @@
       "full_name": "MikeMcl/big.js",
       "url": "https://github.com/MikeMcl/big.js",
       "desc": "A small, fast JavaScript library for arbitrary-precision decimal arithmetic.",
-      "stars": 5206,
+      "stars": 5209,
       "lang": "JavaScript",
       "topics": [
         "arbitrary-precision",
@@ -2310,7 +2328,7 @@
       "full_name": "dimforge/nalgebra",
       "url": "https://github.com/dimforge/nalgebra",
       "desc": "Linear algebra library for Rust.",
-      "stars": 4833,
+      "stars": 4834,
       "lang": "Rust",
       "topics": [
         "algebra",
@@ -2326,7 +2344,7 @@
       "full_name": "dpilger26/NumCpp",
       "url": "https://github.com/dpilger26/NumCpp",
       "desc": "C++ implementation of the Python Numpy library",
-      "stars": 3976,
+      "stars": 3977,
       "lang": "C++",
       "topics": [
         "algorithms",
@@ -2344,7 +2362,7 @@
       "full_name": "scalanlp/breeze",
       "url": "https://github.com/scalanlp/breeze",
       "desc": "Breeze is/was a numerical processing library for Scala.",
-      "stars": 3468,
+      "stars": 3471,
       "lang": "Scala",
       "topics": [],
       "pushed": "2025-10-04",
@@ -2355,7 +2373,7 @@
       "full_name": "flame/blis",
       "url": "https://github.com/flame/blis",
       "desc": "BLAS-like Library Instantiation Software Framework",
-      "stars": 2715,
+      "stars": 2718,
       "lang": "C",
       "topics": [
         "blas",
@@ -2373,7 +2391,7 @@
       "full_name": "markrogoyski/math-php",
       "url": "https://github.com/markrogoyski/math-php",
       "desc": "Powerful modern math library for PHP: Features descriptive statistics and regressions; Continuous and discrete probability distributions; Linear algebra with matrices and vectors, Numerical analysis; special mathematical",
-      "stars": 2415,
+      "stars": 2416,
       "lang": "PHP",
       "topics": [
         "algebra",
@@ -2391,7 +2409,7 @@
       "full_name": "casadi/casadi",
       "url": "https://github.com/casadi/casadi",
       "desc": "CasADi is a symbolic framework for numeric optimization implementing automatic differentiation in forward and reverse modes on sparse matrix-valued computational graphs. It supports self-contained C-code generation and i",
-      "stars": 2349,
+      "stars": 2357,
       "lang": "SWIG",
       "topics": [
         "academic-project",
@@ -2401,7 +2419,7 @@
         "derivatives",
         "javascript"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "archived": false,
       "task": "Numerics"
     },
@@ -2409,7 +2427,7 @@
       "full_name": "brick/math",
       "url": "https://github.com/brick/math",
       "desc": "Arbitrary-precision arithmetic library for PHP",
-      "stars": 2184,
+      "stars": 2183,
       "lang": "PHP",
       "topics": [
         "arbitrary-precision",
@@ -2427,7 +2445,7 @@
       "full_name": "bitshifter/glam-rs",
       "url": "https://github.com/bitshifter/glam-rs",
       "desc": "A simple and fast linear algebra library for games and graphics",
-      "stars": 2110,
+      "stars": 2114,
       "lang": "Rust",
       "topics": [
         "3d-math-libraries",
@@ -2435,7 +2453,7 @@
         "simd",
         "sse2"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Linear algebra"
     },
@@ -2443,7 +2461,7 @@
       "full_name": "microsoft/DirectXMath",
       "url": "https://github.com/microsoft/DirectXMath",
       "desc": "DirectXMath is an all inline SIMD C++ linear algebra library for use in games and graphics apps",
-      "stars": 1829,
+      "stars": 1831,
       "lang": "C++",
       "topics": [
         "arm-neon",
@@ -2461,7 +2479,7 @@
       "full_name": "nschloe/awesome-scientific-computing",
       "url": "https://github.com/nschloe/awesome-scientific-computing",
       "desc": ":sunglasses: Curated list of awesome software for numerical analysis and scientific computing",
-      "stars": 1613,
+      "stars": 1614,
       "lang": "Python",
       "topics": [
         "awesome",
@@ -2479,7 +2497,7 @@
       "full_name": "NVIDIA/MatX",
       "url": "https://github.com/NVIDIA/MatX",
       "desc": "An efficient C++20 GPU numerical computing library with Python-like syntax",
-      "stars": 1455,
+      "stars": 1457,
       "lang": "C++",
       "topics": [
         "cuda",
@@ -2488,7 +2506,7 @@
         "gpu-computing",
         "hpc"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Numerics"
     },
@@ -2496,7 +2514,7 @@
       "full_name": "mpmath/mpmath",
       "url": "https://github.com/mpmath/mpmath",
       "desc": "Python library for arbitrary-precision floating-point arithmetic",
-      "stars": 1248,
+      "stars": 1247,
       "lang": "Python",
       "topics": [
         "arbitrary-precision",
@@ -2506,9 +2524,20 @@
         "numerical-integration",
         "numerical-methods"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Big numbers"
+    },
+    {
+      "full_name": "PX4/eigen",
+      "url": "https://github.com/PX4/eigen",
+      "desc": "Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms.",
+      "stars": 1203,
+      "lang": "C++",
+      "topics": [],
+      "pushed": "2023-10-18",
+      "archived": false,
+      "task": "Numerics"
     },
     {
       "full_name": "rustgd/cgmath",
@@ -2529,21 +2558,10 @@
       "task": "Linear algebra"
     },
     {
-      "full_name": "PX4/eigen",
-      "url": "https://github.com/PX4/eigen",
-      "desc": "Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms.",
-      "stars": 1195,
-      "lang": "C++",
-      "topics": [],
-      "pushed": "2023-10-18",
-      "archived": false,
-      "task": "Numerics"
-    },
-    {
       "full_name": "symbolica-dev/symbolica",
       "url": "https://github.com/symbolica-dev/symbolica",
       "desc": "Symbolica is a high-performance computer algebra library for Python and Rust. Manipulate large expressions, match patterns, and generate optimized numerical code — at unprecedented speed.",
-      "stars": 1022,
+      "stars": 1027,
       "lang": "Rust",
       "topics": [
         "arithmetic",
@@ -2553,7 +2571,7 @@
         "factorization",
         "greatest-common-divisor"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Compression"
     },
@@ -2561,7 +2579,7 @@
       "full_name": "ddemidov/amgcl",
       "url": "https://github.com/ddemidov/amgcl",
       "desc": "C++ library for solving large sparse linear systems with algebraic multigrid method",
-      "stars": 889,
+      "stars": 888,
       "lang": "C++",
       "topics": [
         "amg",
@@ -2571,7 +2589,7 @@
         "gpgpu",
         "linear-solvers"
       ],
-      "pushed": "2026-11-18",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Linear algebra"
     },
@@ -2579,7 +2597,7 @@
       "full_name": "stan-dev/math",
       "url": "https://github.com/stan-dev/math",
       "desc": "The Stan Math Library is a C++ template library for automatic differentiation of any order using forward, reverse, and mixed modes.  It includes a range of built-in functions for probabilistic modeling, linear algebra, a",
-      "stars": 848,
+      "stars": 850,
       "lang": "C++",
       "topics": [
         "automatic-differentiation",
@@ -2597,7 +2615,7 @@
       "full_name": "attaswift/BigInt",
       "url": "https://github.com/attaswift/BigInt",
       "desc": "Arbitrary-precision arithmetic in pure Swift",
-      "stars": 820,
+      "stars": 819,
       "lang": "Swift",
       "topics": [],
       "pushed": "2026-10-25",
@@ -2610,7 +2628,7 @@
       "full_name": "Turfjs/turf",
       "url": "https://github.com/Turfjs/turf",
       "desc": "A modular geospatial engine written in JavaScript and TypeScript",
-      "stars": 10576,
+      "stars": 10585,
       "lang": "TypeScript",
       "topics": [
         "algorithm",
@@ -2620,7 +2638,7 @@
         "gis",
         "javascript"
       ],
-      "pushed": "2026-12-02",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Geometry"
     },
@@ -2628,7 +2646,7 @@
       "full_name": "CGAL/cgal",
       "url": "https://github.com/CGAL/cgal",
       "desc": "The public CGAL repository, see the README below",
-      "stars": 6161,
+      "stars": 6169,
       "lang": "C++",
       "topics": [
         "algorithms",
@@ -2638,7 +2656,7 @@
         "cgal",
         "computational-geometry"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Geometry"
     },
@@ -2646,7 +2664,7 @@
       "full_name": "mourner/rbush",
       "url": "https://github.com/mourner/rbush",
       "desc": "RBush — a high-performance JavaScript R-tree-based 2D spatial index for points and rectangles",
-      "stars": 2791,
+      "stars": 2796,
       "lang": "JavaScript",
       "topics": [
         "algorithm",
@@ -2663,7 +2681,7 @@
       "full_name": "mapbox/delaunator",
       "url": "https://github.com/mapbox/delaunator",
       "desc": "An incredibly fast JavaScript library for Delaunay triangulation of 2D points",
-      "stars": 2653,
+      "stars": 2655,
       "lang": "JavaScript",
       "topics": [
         "2d",
@@ -2681,7 +2699,7 @@
       "full_name": "mapbox/earcut",
       "url": "https://github.com/mapbox/earcut",
       "desc": "The fastest and smallest JavaScript polygon triangulation library for your WebGL apps",
-      "stars": 2640,
+      "stars": 2644,
       "lang": "JavaScript",
       "topics": [
         "algorithm",
@@ -2691,7 +2709,7 @@
         "polygon",
         "tessellation"
       ],
-      "pushed": "2026-10-23",
+      "pushed": "2026-12-15",
       "archived": false,
       "task": "Geometry"
     },
@@ -2699,7 +2717,7 @@
       "full_name": "nortikin/sverchok",
       "url": "https://github.com/nortikin/sverchok",
       "desc": "Node-based visual programming for parametric 3D modeling and computational geometry in Blender",
-      "stars": 2609,
+      "stars": 2616,
       "lang": "Python",
       "topics": [
         "architecture",
@@ -2709,7 +2727,7 @@
         "blender3d",
         "cad"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Geometry"
     },
@@ -2734,7 +2752,7 @@
       "full_name": "jasonwebb/morphogenesis-resources",
       "url": "https://github.com/jasonwebb/morphogenesis-resources",
       "desc": "Resources on the topic of digital morphogenesis (creating form with code). Includes links to major articles, code repos, creative projects, books, software, and more.",
-      "stars": 2320,
+      "stars": 2323,
       "lang": null,
       "topics": [
         "computational-geometry",
@@ -2752,7 +2770,7 @@
       "full_name": "locationtech/jts",
       "url": "https://github.com/locationtech/jts",
       "desc": "The JTS Topology Suite is a Java library for creating and manipulating vector geometry.",
-      "stars": 2251,
+      "stars": 2252,
       "lang": "Java",
       "topics": [
         "computational-geometry",
@@ -2809,7 +2827,7 @@
         "fast-fourier-transform",
         "linear-algebra"
       ],
-      "pushed": "2026-10-25",
+      "pushed": "2026-12-15",
       "archived": false,
       "task": "Geometry"
     },
@@ -2817,7 +2835,7 @@
       "full_name": "artem-ogre/CDT",
       "url": "https://github.com/artem-ogre/CDT",
       "desc": "Constrained Delaunay Triangulation (C++)",
-      "stars": 1489,
+      "stars": 1490,
       "lang": "C++",
       "topics": [
         "c-plus-plus",
@@ -2827,7 +2845,7 @@
         "conforming",
         "constrained"
       ],
-      "pushed": "2026-11-26",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Geometry"
     },
@@ -2863,7 +2881,7 @@
         "polygon-clipping-algorithm",
         "polygon-intersection"
       ],
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-16",
       "archived": false,
       "task": "Geometry"
     },
@@ -2882,7 +2900,7 @@
       "full_name": "rabbit-ear/rabbit-ear",
       "url": "https://github.com/rabbit-ear/rabbit-ear",
       "desc": "computational origami library",
-      "stars": 657,
+      "stars": 656,
       "lang": "JavaScript",
       "topics": [
         "art",
@@ -2900,7 +2918,7 @@
       "full_name": "mfogel/polygon-clipping",
       "url": "https://github.com/mfogel/polygon-clipping",
       "desc": "Apply boolean polygon clipping operations (union, intersection, difference, xor) to your Polygons & MultiPolygons.",
-      "stars": 646,
+      "stars": 645,
       "lang": "JavaScript",
       "topics": [
         "boolean-operations",
@@ -2918,7 +2936,7 @@
       "full_name": "delfrrr/delaunator-cpp",
       "url": "https://github.com/delfrrr/delaunator-cpp",
       "desc": "A really fast C++ library for Delaunay triangulation of 2D points",
-      "stars": 606,
+      "stars": 607,
       "lang": "C++",
       "topics": [
         "2d",
@@ -2947,7 +2965,7 @@
       "full_name": "jhasse/poly2tri",
       "url": "https://github.com/jhasse/poly2tri",
       "desc": "2D constrained Delaunay triangulation library",
-      "stars": 529,
+      "stars": 530,
       "lang": "C++",
       "topics": [
         "delaunay",
@@ -2983,7 +3001,7 @@
       "stars": 288,
       "lang": "Cuda",
       "topics": [],
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Geometry"
     },
@@ -3038,7 +3056,7 @@
       "full_name": "GSharker/G-Shark",
       "url": "https://github.com/GSharker/G-Shark",
       "desc": "G-Shark is a free and open-source geometry library designed for computational designers and software developers in the Architecture, Engineering, and Construction (AEC) industry.",
-      "stars": 240,
+      "stars": 241,
       "lang": "C#",
       "topics": [
         "architecture",
@@ -3089,7 +3107,7 @@
         "rust",
         "wasm"
       ],
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Geometry"
     }
@@ -3099,7 +3117,7 @@
       "full_name": "eriklindernoren/ML-From-Scratch",
       "url": "https://github.com/eriklindernoren/ML-From-Scratch",
       "desc": "Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.",
-      "stars": 33530,
+      "stars": 33543,
       "lang": "Python",
       "topics": [
         "data-mining",
@@ -3117,7 +3135,7 @@
       "full_name": "dmlc/xgboost",
       "url": "https://github.com/dmlc/xgboost",
       "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-      "stars": 29078,
+      "stars": 29109,
       "lang": "C++",
       "topics": [
         "distributed-systems",
@@ -3127,7 +3145,7 @@
         "machine-learning",
         "xgboost"
       ],
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Ensembles"
     },
@@ -3135,7 +3153,7 @@
       "full_name": "dennybritz/reinforcement-learning",
       "url": "https://github.com/dennybritz/reinforcement-learning",
       "desc": "Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorflow. Exercises and Solutions to accompany Sutton's Book and David Silver's course.",
-      "stars": 22191,
+      "stars": 22193,
       "lang": "Jupyter Notebook",
       "topics": [],
       "pushed": "2023-07-13",
@@ -3146,7 +3164,7 @@
       "full_name": "openai/baselines",
       "url": "https://github.com/openai/baselines",
       "desc": "OpenAI Baselines: high-quality implementations of reinforcement learning algorithms",
-      "stars": 16795,
+      "stars": 16799,
       "lang": "Python",
       "topics": [],
       "pushed": "2024-08-01",
@@ -3157,7 +3175,7 @@
       "full_name": "DLR-RM/stable-baselines3",
       "url": "https://github.com/DLR-RM/stable-baselines3",
       "desc": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
-      "stars": 14128,
+      "stars": 14146,
       "lang": "Python",
       "topics": [
         "baselines",
@@ -3175,7 +3193,7 @@
       "full_name": "vwxyzjn/cleanrl",
       "url": "https://github.com/vwxyzjn/cleanrl",
       "desc": "High-quality single file implementation of Deep Reinforcement Learning algorithms with research-friendly features (PPO, DQN, C51, DDPG, TD3, SAC, PPG)",
-      "stars": 10787,
+      "stars": 10801,
       "lang": "Python",
       "topics": [
         "a2c",
@@ -3193,7 +3211,7 @@
       "full_name": "catboost/catboost",
       "url": "https://github.com/catboost/catboost",
       "desc": "A fast, scalable, high performance Gradient Boosting on Decision Trees library, used for ranking, classification, regression and other machine learning tasks for Python, R, Java, C++. Supports computation on CPU and GPU.",
-      "stars": 9246,
+      "stars": 9255,
       "lang": "C++",
       "topics": [
         "big-data",
@@ -3203,7 +3221,7 @@
         "cuda",
         "data-mining"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Ensembles"
     },
@@ -3211,7 +3229,7 @@
       "full_name": "p-christ/Deep-Reinforcement-Learning-Algorithms-with-PyTorch",
       "url": "https://github.com/p-christ/Deep-Reinforcement-Learning-Algorithms-with-PyTorch",
       "desc": "PyTorch implementations of deep reinforcement learning algorithms and environments",
-      "stars": 5934,
+      "stars": 5935,
       "lang": "Python",
       "topics": [],
       "pushed": "2024-07-25",
@@ -3222,7 +3240,7 @@
       "full_name": "Spandan-Madan/DeepLearningProject",
       "url": "https://github.com/Spandan-Madan/DeepLearningProject",
       "desc": "An in-depth machine learning tutorial introducing readers to a whole machine learning pipeline from scratch.",
-      "stars": 4815,
+      "stars": 4817,
       "lang": "HTML",
       "topics": [
         "deep-learning",
@@ -3256,7 +3274,7 @@
       "full_name": "aadi1011/AI-ML-Roadmap-from-scratch",
       "url": "https://github.com/aadi1011/AI-ML-Roadmap-from-scratch",
       "desc": "Become skilled in Artificial Intelligence, Machine Learning, Generative AI, Deep Learning, Data Science, Natural Language Processing, Reinforcement Learning and more with this complete 0 to 100 repository.",
-      "stars": 4355,
+      "stars": 4360,
       "lang": null,
       "topics": [
         "ai",
@@ -3274,7 +3292,7 @@
       "full_name": "XinJingHao/DRL-Pytorch",
       "url": "https://github.com/XinJingHao/DRL-Pytorch",
       "desc": "Clean, Robust, and Unified PyTorch implementation of popular Deep Reinforcement Learning (DRL) algorithms (Q-learning, Duel DDQN, PER, C51, Noisy DQN, PPO, DDPG, TD3, SAC, ASL)",
-      "stars": 3471,
+      "stars": 3472,
       "lang": "Python",
       "topics": [
         "asl",
@@ -3305,7 +3323,7 @@
       "full_name": "Tanu-N-Prabhu/Python",
       "url": "https://github.com/Tanu-N-Prabhu/Python",
       "desc": "This repository helps you learn Python and Machine Learning from scratch.",
-      "stars": 2344,
+      "stars": 2349,
       "lang": "Jupyter Notebook",
       "topics": [
         "data",
@@ -3315,7 +3333,7 @@
         "datascraping",
         "google-colab"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "ML from scratch"
     },
@@ -3323,7 +3341,7 @@
       "full_name": "dennybritz/nn-from-scratch",
       "url": "https://github.com/dennybritz/nn-from-scratch",
       "desc": "Implementing a Neural Network from Scratch",
-      "stars": 2344,
+      "stars": 2345,
       "lang": "Jupyter Notebook",
       "topics": [],
       "pushed": "2023-08-14",
@@ -3334,7 +3352,7 @@
       "full_name": "neonwatty/machine-learning-refined",
       "url": "https://github.com/neonwatty/machine-learning-refined",
       "desc": "Master the fundamentals of machine learning, deep learning, and mathematical optimization by building key concepts and models from scratch using Python.",
-      "stars": 2317,
+      "stars": 2320,
       "lang": "Python",
       "topics": [
         "artificial-intelligence",
@@ -3363,7 +3381,7 @@
       "full_name": "Sentdex/NNfSiX",
       "url": "https://github.com/Sentdex/NNfSiX",
       "desc": "Neural Networks from Scratch in various programming languages",
-      "stars": 1608,
+      "stars": 1609,
       "lang": "C++",
       "topics": [],
       "pushed": "2023-09-24",
@@ -3406,7 +3424,7 @@
       "full_name": "rail-berkeley/softlearning",
       "url": "https://github.com/rail-berkeley/softlearning",
       "desc": "Softlearning is a reinforcement learning framework for training maximum entropy policies in continuous domains. Includes the official implementation of the Soft Actor-Critic algorithm.",
-      "stars": 1440,
+      "stars": 1441,
       "lang": "Python",
       "topics": [
         "deep-learning",
@@ -3452,7 +3470,7 @@
       "full_name": "TheAlgorithms/R",
       "url": "https://github.com/TheAlgorithms/R",
       "desc": "Collection of various algorithms implemented in R.",
-      "stars": 1227,
+      "stars": 1230,
       "lang": "R",
       "topics": [
         "algorithm",
@@ -3502,7 +3520,7 @@
       "full_name": "AssemblyAI-Community/Machine-Learning-From-Scratch",
       "url": "https://github.com/AssemblyAI-Community/Machine-Learning-From-Scratch",
       "desc": "Implementation of popular ML algorithms from scratch",
-      "stars": 993,
+      "stars": 994,
       "lang": "Python",
       "topics": [],
       "pushed": "2024-01-09",
@@ -3513,7 +3531,7 @@
       "full_name": "benedekrozemberczki/ClusterGCN",
       "url": "https://github.com/benedekrozemberczki/ClusterGCN",
       "desc": "A PyTorch implementation of \"Cluster-GCN: An Efficient Algorithm for Training Deep and Large Graph Convolutional Networks\" (KDD 2019).",
-      "stars": 802,
+      "stars": 803,
       "lang": "Python",
       "topics": [
         "clustering",
@@ -3531,7 +3549,7 @@
       "full_name": "google/yggdrasil-decision-forests",
       "url": "https://github.com/google/yggdrasil-decision-forests",
       "desc": "A library to train, evaluate, interpret, and productionize decision forest models such as Random Forest and Gradient Boosted Decision Trees. ",
-      "stars": 682,
+      "stars": 683,
       "lang": "C++",
       "topics": [
         "cart",
@@ -3541,7 +3559,7 @@
         "decision-trees",
         "distributed-computing"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Ensembles"
     },
@@ -3569,7 +3587,7 @@
       "full_name": "guofei9987/scikit-opt",
       "url": "https://github.com/guofei9987/scikit-opt",
       "desc": "Genetic Algorithm, Particle Swarm Optimization, Simulated Annealing, Ant Colony Optimization Algorithm,Immune Algorithm, Artificial Fish Swarm Algorithm, Differential Evolution and TSP(Traveling salesman) ",
-      "stars": 6745,
+      "stars": 6747,
       "lang": "Python",
       "topics": [
         "ant-colony-algorithm",
@@ -3587,7 +3605,7 @@
       "full_name": "diego-vicente/som-tsp",
       "url": "https://github.com/diego-vicente/som-tsp",
       "desc": "Solving the Traveling Salesman Problem using Self-Organizing Maps",
-      "stars": 3925,
+      "stars": 3926,
       "lang": "Python",
       "topics": [
         "self-organizing-map",
@@ -3605,7 +3623,7 @@
       "full_name": "coin-or/pulp",
       "url": "https://github.com/coin-or/pulp",
       "desc": "A python Linear Programming API",
-      "stars": 2504,
+      "stars": 2507,
       "lang": "Python",
       "topics": [
         "constraints",
@@ -3622,7 +3640,7 @@
       "full_name": "ahmedfgad/GeneticAlgorithmPython",
       "url": "https://github.com/ahmedfgad/GeneticAlgorithmPython",
       "desc": "Source code of PyGAD, a Python 3 library for building the genetic algorithm and training machine learning algorithms (Keras & PyTorch).",
-      "stars": 2234,
+      "stars": 2236,
       "lang": "Python",
       "topics": [
         "deep-learning",
@@ -3640,7 +3658,7 @@
       "full_name": "ljvmiranda921/pyswarms",
       "url": "https://github.com/ljvmiranda921/pyswarms",
       "desc": "A research toolkit for particle swarm optimization in Python ",
-      "stars": 1404,
+      "stars": 1405,
       "lang": "Python",
       "topics": [
         "algorithm",
@@ -3658,7 +3676,7 @@
       "full_name": "giacomelli/GeneticSharp",
       "url": "https://github.com/giacomelli/GeneticSharp",
       "desc": "GeneticSharp is a fast, extensible, multi-platform and multithreading C# Genetic Algorithm library that simplifies the development of applications using Genetic Algorithms (GAs).",
-      "stars": 1373,
+      "stars": 1374,
       "lang": "C#",
       "topics": [
         "artificial-intelligence",
@@ -3712,7 +3730,7 @@
       "full_name": "esa/pagmo2",
       "url": "https://github.com/esa/pagmo2",
       "desc": "A C++ platform to perform parallel computations of optimisation tasks (global and local) via the asynchronous generalized island model.",
-      "stars": 948,
+      "stars": 949,
       "lang": "C++",
       "topics": [
         "artificial-intelligence",
@@ -3787,7 +3805,7 @@
         "constraints",
         "copr"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "CSP"
     },
@@ -3795,7 +3813,7 @@
       "full_name": "ange-yaghi/simple-2d-constraint-solver",
       "url": "https://github.com/ange-yaghi/simple-2d-constraint-solver",
       "desc": "Simple physics simulator with support for rigid bodies, force generators and constraints.",
-      "stars": 706,
+      "stars": 707,
       "lang": "C++",
       "topics": [],
       "pushed": "2024-05-02",
@@ -3806,7 +3824,7 @@
       "full_name": "scipopt/scip",
       "url": "https://github.com/scipopt/scip",
       "desc": "SCIP - Solving Constraint Integer Programs",
-      "stars": 692,
+      "stars": 693,
       "lang": "C",
       "topics": [
         "constraint-programming",
@@ -3816,7 +3834,7 @@
         "mip",
         "mip-solver"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "CSP"
     },
@@ -3834,7 +3852,7 @@
         "optimization",
         "python"
       ],
-      "pushed": "2026-11-02",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Evolutionary"
     },
@@ -3842,7 +3860,7 @@
       "full_name": "subprotocol/genetic-js",
       "url": "https://github.com/subprotocol/genetic-js",
       "desc": "Advanced genetic and evolutionary algorithm library written in Javascript",
-      "stars": 618,
+      "stars": 619,
       "lang": "JavaScript",
       "topics": [],
       "pushed": "2022-02-04",
@@ -3871,7 +3889,7 @@
       "full_name": "100/Solid",
       "url": "https://github.com/100/Solid",
       "desc": "🎯 A comprehensive gradient-free optimization framework written in Python",
-      "stars": 584,
+      "stars": 583,
       "lang": "Python",
       "topics": [
         "algorithm",
@@ -3897,7 +3915,7 @@
         "multiobjective-optimization",
         "software-framework"
       ],
-      "pushed": "2026-12-01",
+      "pushed": "2026-12-16",
       "archived": false,
       "task": "Metaheuristics"
     },
@@ -3951,10 +3969,21 @@
       "task": "CSP"
     },
     {
+      "full_name": "coin-or/Clp",
+      "url": "https://github.com/coin-or/Clp",
+      "desc": "COIN-OR Linear Programming Solver",
+      "stars": 502,
+      "lang": "C++",
+      "topics": [],
+      "pushed": "2026-12-20",
+      "archived": false,
+      "task": "OR"
+    },
+    {
       "full_name": "hackware1993/Flutter_ConstraintLayout",
       "url": "https://github.com/hackware1993/Flutter_ConstraintLayout",
       "desc": "A super powerful Stack, build flexible layouts with constraints. Similar to ConstraintLayout for Android and AutoLayout for iOS. But the code implementation is much more efficient, it has O(n) layout time complexity and ",
-      "stars": 502,
+      "stars": 501,
       "lang": "Dart",
       "topics": [
         "autolayout",
@@ -3967,17 +3996,6 @@
       "pushed": "2024-12-07",
       "archived": false,
       "task": "CSP"
-    },
-    {
-      "full_name": "coin-or/Clp",
-      "url": "https://github.com/coin-or/Clp",
-      "desc": "COIN-OR Linear Programming Solver",
-      "stars": 502,
-      "lang": "C++",
-      "topics": [],
-      "pushed": "2026-12-14",
-      "archived": false,
-      "task": "OR"
     },
     {
       "full_name": "rust-or/good_lp",
@@ -4019,7 +4037,7 @@
       "full_name": "JWally/jsLPSolver",
       "url": "https://github.com/JWally/jsLPSolver",
       "desc": "Simple OOP javaScript library to solve linear programs, and mixed integer linear programs",
-      "stars": 465,
+      "stars": 467,
       "lang": "TypeScript",
       "topics": [
         "constraint-optimization",
@@ -4027,7 +4045,7 @@
         "linear-programming",
         "simplex-algorithm"
       ],
-      "pushed": "2026-12-05",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "OR"
     },
@@ -4059,7 +4077,7 @@
       "full_name": "opencv/opencv",
       "url": "https://github.com/opencv/opencv",
       "desc": "Open Source Computer Vision Library",
-      "stars": 92050,
+      "stars": 92126,
       "lang": "C++",
       "topics": [
         "c-plus-plus",
@@ -4068,7 +4086,7 @@
         "image-processing",
         "opencv"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Image processing"
     },
@@ -4076,7 +4094,7 @@
       "full_name": "lovell/sharp",
       "url": "https://github.com/lovell/sharp",
       "desc": "High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library.",
-      "stars": 32922,
+      "stars": 32942,
       "lang": "JavaScript",
       "topics": [
         "avif",
@@ -4086,7 +4104,7 @@
         "image",
         "image-processing"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Image processing"
     },
@@ -4094,7 +4112,7 @@
       "full_name": "ImageMagick/ImageMagick",
       "url": "https://github.com/ImageMagick/ImageMagick",
       "desc": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integrat",
-      "stars": 18086,
+      "stars": 18123,
       "lang": "C",
       "topics": [
         "command-line-image-tool",
@@ -4104,7 +4122,7 @@
         "image-processing",
         "imagemagick"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-20",
       "archived": false,
       "task": "Image processing"
     },
@@ -4112,7 +4130,7 @@
       "full_name": "libvips/libvips",
       "url": "https://github.com/libvips/libvips",
       "desc": "A fast image processing library with low memory needs.",
-      "stars": 11888,
+      "stars": 11902,
       "lang": "C",
       "topics": [
         "c",
@@ -4122,7 +4140,7 @@
         "hdr",
         "heic"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Image processing"
     },
@@ -4130,7 +4148,7 @@
       "full_name": "open-edge-platform/anomalib",
       "url": "https://github.com/open-edge-platform/anomalib",
       "desc": "An anomaly detection library comprising state-of-the-art algorithms and features such as experiment management, hyper-parameter optimization, and edge inference.",
-      "stars": 6478,
+      "stars": 6500,
       "lang": "Python",
       "topics": [
         "anomaly-detection",
@@ -4140,7 +4158,7 @@
         "neural-network-compression",
         "openvino"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Vision"
     },
@@ -4148,7 +4166,7 @@
       "full_name": "silvia-odwyer/photon",
       "url": "https://github.com/silvia-odwyer/photon",
       "desc": "⚡ Rust/WebAssembly image processing library",
-      "stars": 3922,
+      "stars": 3927,
       "lang": "Rust",
       "topics": [
         "hacktoberfest",
@@ -4166,7 +4184,7 @@
       "full_name": "zxing-js/library",
       "url": "https://github.com/zxing-js/library",
       "desc": "Multi-format 1D/2D barcode image processing library, usable in JavaScript ecosystem.",
-      "stars": 2953,
+      "stars": 2954,
       "lang": "TypeScript",
       "topics": [
         "barcode",
@@ -4194,7 +4212,7 @@
         "cuda",
         "cv-cuda"
       ],
-      "pushed": "2026-10-20",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Image processing"
     },
@@ -4212,7 +4230,7 @@
         "emgucv",
         "image-classification"
       ],
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Image processing"
     },
@@ -4220,7 +4238,7 @@
       "full_name": "ermig1979/Simd",
       "url": "https://github.com/ermig1979/Simd",
       "desc": "C++ image processing and machine learning library with using of SIMD: SSE, AVX, AVX-512, AMX  for x86/x64, NEON, SVE for ARM, HVX for Hexagon",
-      "stars": 2283,
+      "stars": 2285,
       "lang": "C++",
       "topics": [
         "amx",
@@ -4230,7 +4248,7 @@
         "c-plus-plus",
         "haar-cascade"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Image processing"
     },
@@ -4313,7 +4331,7 @@
       "full_name": "librosa/librosa",
       "url": "https://github.com/librosa/librosa",
       "desc": "Python library for audio and music analysis",
-      "stars": 10094,
+      "stars": 10314,
       "lang": "Python",
       "topics": [
         "audio",
@@ -4323,7 +4341,7 @@
         "python",
         "scipy"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "DSP"
     },
@@ -4331,7 +4349,7 @@
       "full_name": "gnuradio/gnuradio",
       "url": "https://github.com/gnuradio/gnuradio",
       "desc": "GNU Radio – the Free and Open Software Radio Ecosystem",
-      "stars": 6413,
+      "stars": 6430,
       "lang": "C++",
       "topics": [
         "c-plus-plus",
@@ -4349,7 +4367,7 @@
       "full_name": "cgzirim/seek-tune",
       "url": "https://github.com/cgzirim/seek-tune",
       "desc": "An implementation of Shazam's song recognition algorithm.",
-      "stars": 5603,
+      "stars": 5604,
       "lang": "Go",
       "topics": [
         "audio-fingerprinting",
@@ -4367,7 +4385,7 @@
       "full_name": "AllenDowney/ThinkDSP",
       "url": "https://github.com/AllenDowney/ThinkDSP",
       "desc": "Think DSP: Digital Signal Processing in Python, by Allen B. Downey. First-edition book (free PDF and EPUB), chapter notebooks, and the think-dsp package.",
-      "stars": 4712,
+      "stars": 4714,
       "lang": "Jupyter Notebook",
       "topics": [
         "dsp",
@@ -4383,7 +4401,7 @@
       "full_name": "MTG/essentia",
       "url": "https://github.com/MTG/essentia",
       "desc": "C++ library for audio and music analysis, description and synthesis, including Python bindings",
-      "stars": 3852,
+      "stars": 3862,
       "lang": "C++",
       "topics": [
         "audio",
@@ -4401,7 +4419,7 @@
       "full_name": "grame-cncm/faust",
       "url": "https://github.com/grame-cncm/faust",
       "desc": "Functional programming language for signal processing and sound synthesis",
-      "stars": 3247,
+      "stars": 3253,
       "lang": "C++",
       "topics": [
         "audio",
@@ -4411,7 +4429,7 @@
         "compiler",
         "cpp"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "DSP"
     },
@@ -4419,7 +4437,7 @@
       "full_name": "olilarkin/awesome-musicdsp",
       "url": "https://github.com/olilarkin/awesome-musicdsp",
       "desc": "A curated list of my favourite music DSP and audio programming resources",
-      "stars": 3077,
+      "stars": 3079,
       "lang": null,
       "topics": [
         "audio",
@@ -4437,7 +4455,7 @@
       "full_name": "chaosprint/glicol",
       "url": "https://github.com/chaosprint/glicol",
       "desc": "Graph-oriented live coding language and music/audio DSP library written in Rust",
-      "stars": 3031,
+      "stars": 3033,
       "lang": "Rust",
       "topics": [
         "audio",
@@ -4455,7 +4473,7 @@
       "full_name": "pschatzmann/arduino-audio-tools",
       "url": "https://github.com/pschatzmann/arduino-audio-tools",
       "desc": "Audio Tools (a powerful Audio library for Microcontrollers and the Desktop)",
-      "stars": 2441,
+      "stars": 2443,
       "lang": "C",
       "topics": [
         "arduino",
@@ -4473,7 +4491,7 @@
       "full_name": "jgaeddert/liquid-dsp",
       "url": "https://github.com/jgaeddert/liquid-dsp",
       "desc": "digital signal processing library for software-defined radios",
-      "stars": 2352,
+      "stars": 2355,
       "lang": "C",
       "topics": [],
       "pushed": "2026-12-10",
@@ -4484,7 +4502,7 @@
       "full_name": "iver56/audiomentations",
       "url": "https://github.com/iver56/audiomentations",
       "desc": "A Python library for audio data augmentation. Useful for making audio ML models work well in the real world, not just in the lab.",
-      "stars": 2336,
+      "stars": 2335,
       "lang": "Python",
       "topics": [
         "audio",
@@ -4502,7 +4520,7 @@
       "full_name": "mborgerding/kissfft",
       "url": "https://github.com/mborgerding/kissfft",
       "desc": "a Fast Fourier Transform (FFT) library that tries to Keep it Simple, Stupid",
-      "stars": 2018,
+      "stars": 2022,
       "lang": "C",
       "topics": [],
       "pushed": "2026-11-18",
@@ -4513,7 +4531,7 @@
       "full_name": "DTolm/VkFFT",
       "url": "https://github.com/DTolm/VkFFT",
       "desc": "Vulkan/CUDA/HIP/OpenCL/Level Zero/Metal Fast Fourier Transform library",
-      "stars": 1801,
+      "stars": 1800,
       "lang": "C++",
       "topics": [
         "c2r",
@@ -4531,7 +4549,7 @@
       "full_name": "CPJKU/madmom",
       "url": "https://github.com/CPJKU/madmom",
       "desc": "Python audio and music signal processing library",
-      "stars": 1752,
+      "stars": 1753,
       "lang": "Python",
       "topics": [
         "audio-analysis",
@@ -4549,7 +4567,7 @@
       "full_name": "micknoise/Maximilian",
       "url": "https://github.com/micknoise/Maximilian",
       "desc": "C++ Audio and Music DSP Library",
-      "stars": 1712,
+      "stars": 1714,
       "lang": "C++",
       "topics": [],
       "pushed": "2025-01-04",
@@ -4575,7 +4593,7 @@
       "full_name": "cycfi/q",
       "url": "https://github.com/cycfi/q",
       "desc": "C++ Library for Audio Digital Signal Processing",
-      "stars": 1473,
+      "stars": 1477,
       "lang": "C++",
       "topics": [
         "audio",
@@ -4593,7 +4611,7 @@
       "full_name": "ARM-software/CMSIS-DSP",
       "url": "https://github.com/ARM-software/CMSIS-DSP",
       "desc": "CMSIS-DSP embedded compute library for Cortex-M and Cortex-A",
-      "stars": 1150,
+      "stars": 1145,
       "lang": "C",
       "topics": [
         "ai",
@@ -4603,7 +4621,7 @@
         "embedded",
         "fft"
       ],
-      "pushed": "2026-11-19",
+      "pushed": "2026-12-16",
       "archived": false,
       "task": "DSP"
     },
@@ -4611,7 +4629,7 @@
       "full_name": "fraunhoferportugal/tsfel",
       "url": "https://github.com/fraunhoferportugal/tsfel",
       "desc": "Time Series Feature Extraction Library (TSFEL): 60+ statistical, temporal, spectral and fractal features for time series classification, regression and signal processing in Python",
-      "stars": 1123,
+      "stars": 1127,
       "lang": "Python",
       "topics": [
         "audio",
@@ -4629,7 +4647,7 @@
       "full_name": "ejmahler/RustFFT",
       "url": "https://github.com/ejmahler/RustFFT",
       "desc": "RustFFT is a high-performance FFT library written in pure Rust.",
-      "stars": 969,
+      "stars": 976,
       "lang": "Rust",
       "topics": [],
       "pushed": "2026-11-30",
@@ -4655,17 +4673,6 @@
       "task": "DSP"
     },
     {
-      "full_name": "clMathLibraries/clFFT",
-      "url": "https://github.com/clMathLibraries/clFFT",
-      "desc": "a software library containing FFT functions written in OpenCL",
-      "stars": 651,
-      "lang": "C++",
-      "topics": [],
-      "pushed": "2022-10-05",
-      "archived": false,
-      "task": "DSP"
-    },
-    {
       "full_name": "ar1st0crat/NWaves",
       "url": "https://github.com/ar1st0crat/NWaves",
       "desc": ".NET DSP library with a lot of audio processing functions",
@@ -4687,7 +4694,7 @@
       "full_name": "elemaudio/elementary",
       "url": "https://github.com/elemaudio/elementary",
       "desc": "Elementary is a JavaScript library for digital audio signal processing.",
-      "stars": 526,
+      "stars": 525,
       "lang": "C",
       "topics": [
         "audio",
@@ -4709,6 +4716,17 @@
       "pushed": "2025-12-05",
       "archived": false,
       "task": "DSP"
+    },
+    {
+      "full_name": "jettbrains/-L-",
+      "url": "https://github.com/jettbrains/-L-",
+      "desc": "W3C Strategic Highlights  September 2019  This report was prepared for the September 2019 W3C Advisory Committee Meeting (W3C Member link). See the accompanying W3C Fact Sheet — September 2019. For the previous edition, ",
+      "stars": 180,
+      "lang": null,
+      "topics": [],
+      "pushed": "2021-08-18",
+      "archived": false,
+      "task": "Audio"
     }
   ],
   "distributed-consensus": [
@@ -4716,7 +4734,7 @@
       "full_name": "etcd-io/etcd",
       "url": "https://github.com/etcd-io/etcd",
       "desc": "Distributed reliable key-value store for the most critical data of a distributed system",
-      "stars": 52726,
+      "stars": 52789,
       "lang": "Go",
       "topics": [
         "cncf",
@@ -4726,7 +4744,7 @@
         "distributed-systems",
         "etcd"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Consensus"
     },
@@ -4734,7 +4752,7 @@
       "full_name": "rqlite/rqlite",
       "url": "https://github.com/rqlite/rqlite",
       "desc": "The lightweight, fault-tolerant database built on SQLite. Designed to keep your data highly available with minimal effort.",
-      "stars": 18020,
+      "stars": 18026,
       "lang": "Go",
       "topics": [
         "consensus",
@@ -4744,7 +4762,7 @@
         "fault-tolerance",
         "go"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Consensus"
     },
@@ -4752,7 +4770,7 @@
       "full_name": "tikv/tikv",
       "url": "https://github.com/tikv/tikv",
       "desc": "Distributed transactional key-value database, originally created to complement TiDB",
-      "stars": 17006,
+      "stars": 17010,
       "lang": "Rust",
       "topics": [
         "cncf",
@@ -4762,7 +4780,7 @@
         "key-value",
         "raft"
       ],
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Consensus"
     },
@@ -4770,7 +4788,7 @@
       "full_name": "hyperledger/fabric",
       "url": "https://github.com/hyperledger/fabric",
       "desc": "Hyperledger Fabric is an enterprise-grade permissioned distributed ledger framework for developing solutions and applications. Its modular and versatile design satisfies a broad range of industry use cases. It offers a u",
-      "stars": 16798,
+      "stars": 16803,
       "lang": "Go",
       "topics": [
         "blockchain",
@@ -4780,7 +4798,7 @@
         "fabric",
         "hyperledger"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-20",
       "archived": false,
       "task": "Consensus"
     },
@@ -4788,7 +4806,7 @@
       "full_name": "apache/zookeeper",
       "url": "https://github.com/apache/zookeeper",
       "desc": "Apache ZooKeeper",
-      "stars": 12849,
+      "stars": 12857,
       "lang": "Java",
       "topics": [
         "apache",
@@ -4798,7 +4816,7 @@
         "database",
         "distributed-configuration"
       ],
-      "pushed": "2026-11-25",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Consensus"
     },
@@ -4806,7 +4824,7 @@
       "full_name": "theanalyst/awesome-distributed-systems",
       "url": "https://github.com/theanalyst/awesome-distributed-systems",
       "desc": "A curated list to learn about distributed systems",
-      "stars": 12468,
+      "stars": 12471,
       "lang": null,
       "topics": [
         "architecture",
@@ -4824,7 +4842,7 @@
       "full_name": "hashicorp/raft",
       "url": "https://github.com/hashicorp/raft",
       "desc": "Golang implementation of the Raft consensus protocol",
-      "stars": 9189,
+      "stars": 9191,
       "lang": "Go",
       "topics": [],
       "pushed": "2026-11-29",
@@ -4853,7 +4871,7 @@
       "full_name": "tendermint/tendermint",
       "url": "https://github.com/tendermint/tendermint",
       "desc": "⟁ Tendermint Core (BFT Consensus) in Go",
-      "stars": 5868,
+      "stars": 5867,
       "lang": "Go",
       "topics": [
         "bft",
@@ -4863,7 +4881,7 @@
         "cryptocurrency",
         "cryptography"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Consensus"
     },
@@ -4871,7 +4889,7 @@
       "full_name": "cjdelisle/cjdns",
       "url": "https://github.com/cjdelisle/cjdns",
       "desc": "An encrypted IPv6 network using public-key cryptography for address allocation and a distributed hash table for routing.",
-      "stars": 5428,
+      "stars": 5430,
       "lang": "C",
       "topics": [
         "cjdns",
@@ -4881,7 +4899,7 @@
         "hyperboria",
         "mesh"
       ],
-      "pushed": "2026-11-20",
+      "pushed": "2026-12-15",
       "archived": false,
       "task": "DHT"
     },
@@ -4889,7 +4907,7 @@
       "full_name": "lni/dragonboat",
       "url": "https://github.com/lni/dragonboat",
       "desc": "A feature complete and high performance multi-group Raft library in Go.  ",
-      "stars": 5329,
+      "stars": 5328,
       "lang": "Go",
       "topics": [
         "consensus",
@@ -4925,7 +4943,7 @@
       "full_name": "sofastack/sofa-jraft",
       "url": "https://github.com/sofastack/sofa-jraft",
       "desc": "A production-grade java implementation of RAFT consensus algorithm.",
-      "stars": 3821,
+      "stars": 3822,
       "lang": "Java",
       "topics": [
         "consensus",
@@ -4943,7 +4961,7 @@
       "full_name": "tikv/raft-rs",
       "url": "https://github.com/tikv/raft-rs",
       "desc": "Raft distributed consensus algorithm implemented in Rust.",
-      "stars": 3434,
+      "stars": 3435,
       "lang": "Rust",
       "topics": [
         "distributed-consensus-algorithms",
@@ -4959,7 +4977,7 @@
       "full_name": "Tencent/phxpaxos",
       "url": "https://github.com/Tencent/phxpaxos",
       "desc": "The Paxos library implemented in C++ that has been used in the WeChat production environment.",
-      "stars": 3377,
+      "stars": 3378,
       "lang": "C++",
       "topics": [],
       "pushed": "2023-12-04",
@@ -4970,7 +4988,7 @@
       "full_name": "stateright/stateright",
       "url": "https://github.com/stateright/stateright",
       "desc": "A model checker for implementing distributed systems.",
-      "stars": 2201,
+      "stars": 2212,
       "lang": "Rust",
       "topics": [
         "actor-model",
@@ -4978,7 +4996,7 @@
         "model-checker",
         "paxos"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Consensus"
     },
@@ -4986,7 +5004,7 @@
       "full_name": "apache/ratis",
       "url": "https://github.com/apache/ratis",
       "desc": "Open source Java implementation for Raft consensus protocol.",
-      "stars": 1494,
+      "stars": 1495,
       "lang": "Java",
       "topics": [
         "consensus",
@@ -4994,7 +5012,7 @@
         "java",
         "raft"
       ],
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Consensus"
     },
@@ -5002,7 +5020,7 @@
       "full_name": "eBay/NuRaft",
       "url": "https://github.com/eBay/NuRaft",
       "desc": "C++ implementation of Raft core logic as a replication library",
-      "stars": 1215,
+      "stars": 1217,
       "lang": "C++",
       "topics": [
         "availability",
@@ -5012,7 +5030,7 @@
         "distributed-systems",
         "network"
       ],
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Consensus"
     },
@@ -5033,10 +5051,10 @@
       "full_name": "savoirfairelinux/opendht",
       "url": "https://github.com/savoirfairelinux/opendht",
       "desc": "OpenDHT: a C++17 Distributed Hash Table implementation",
-      "stars": 1154,
+      "stars": 1153,
       "lang": "C++",
       "topics": [],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "DHT"
     },
@@ -5044,7 +5062,7 @@
       "full_name": "otoolep/hraftd",
       "url": "https://github.com/otoolep/hraftd",
       "desc": "A reference use of Hashicorp's Raft implementation",
-      "stars": 1102,
+      "stars": 1103,
       "lang": "Go",
       "topics": [
         "consensus",
@@ -5196,7 +5214,7 @@
     {
       "full_name": "hankcs/HanLP",
       "url": "https://github.com/hankcs/HanLP",
-      "desc": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
+      "desc": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
       "stars": 36556,
       "lang": "Python",
       "topics": [
@@ -5207,7 +5225,7 @@
         "nlp",
         "pos-tagging"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "NLP"
     },
@@ -5215,7 +5233,7 @@
       "full_name": "explosion/spaCy",
       "url": "https://github.com/explosion/spaCy",
       "desc": "💫 Industrial-strength Natural Language Processing (NLP) in Python",
-      "stars": 34146,
+      "stars": 34157,
       "lang": "Python",
       "topics": [
         "ai",
@@ -5269,7 +5287,7 @@
       "full_name": "bminixhofer/nlprule",
       "url": "https://github.com/bminixhofer/nlprule",
       "desc": "A fast, low-resource Natural Language Processing and Text Correction library written in Rust.",
-      "stars": 681,
+      "stars": 682,
       "lang": "Rust",
       "topics": [
         "grammar",
@@ -5302,7 +5320,7 @@
       "full_name": "Quantinuum/lambeq",
       "url": "https://github.com/Quantinuum/lambeq",
       "desc": "A high-level Python library for Quantum Natural Language Processing",
-      "stars": 550,
+      "stars": 552,
       "lang": "Python",
       "topics": [
         "python",
@@ -5340,7 +5358,7 @@
       "full_name": "huggingface/datasets",
       "url": "https://github.com/huggingface/datasets",
       "desc": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools",
-      "stars": 22246,
+      "stars": 22271,
       "lang": "Python",
       "topics": [
         "ai",
@@ -5350,7 +5368,7 @@
         "bioinformatics",
         "computer-vision"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Bioinformatics"
     },
@@ -5358,7 +5376,7 @@
       "full_name": "biopython/biopython",
       "url": "https://github.com/biopython/biopython",
       "desc": "Official git repository for Biopython (originally converted from CVS)",
-      "stars": 5298,
+      "stars": 5305,
       "lang": "Python",
       "topics": [
         "bioinformatics",
@@ -5368,7 +5386,7 @@
         "phylogenetics",
         "protein"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Bioinformatics"
     },
@@ -5376,7 +5394,7 @@
       "full_name": "danielecook/Awesome-Bioinformatics",
       "url": "https://github.com/danielecook/Awesome-Bioinformatics",
       "desc": "A curated list of awesome Bioinformatics libraries and software.",
-      "stars": 4396,
+      "stars": 4400,
       "lang": null,
       "topics": [
         "awesome",
@@ -5391,7 +5409,7 @@
       "full_name": "seandavi/awesome-single-cell",
       "url": "https://github.com/seandavi/awesome-single-cell",
       "desc": "Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.",
-      "stars": 3903,
+      "stars": 3905,
       "lang": null,
       "topics": [
         "analysis-pipeline",
@@ -5409,7 +5427,7 @@
       "full_name": "google/deepvariant",
       "url": "https://github.com/google/deepvariant",
       "desc": "DeepVariant is an analysis pipeline that uses a deep neural network to call genetic variants from next-generation DNA sequencing data.",
-      "stars": 3853,
+      "stars": 3859,
       "lang": "Python",
       "topics": [
         "bioinformatics",
@@ -5427,7 +5445,7 @@
       "full_name": "rust-bio/rust-bio",
       "url": "https://github.com/rust-bio/rust-bio",
       "desc": "This library provides implementations of many algorithms and data structures that are useful for bioinformatics. All provided implementations are rigorously tested via continuous integration.",
-      "stars": 1848,
+      "stars": 1849,
       "lang": "Rust",
       "topics": [],
       "pushed": "2026-12-09",
@@ -5438,7 +5456,7 @@
       "full_name": "omicverse/omicverse",
       "url": "https://github.com/omicverse/omicverse",
       "desc": "A python library for multi omics included bulk, single cell and spatial RNA-seq analysis.",
-      "stars": 1402,
+      "stars": 1392,
       "lang": "Python",
       "topics": [
         "bioinformatics",
@@ -5446,7 +5464,7 @@
         "omics",
         "single-cell"
       ],
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Bioinformatics"
     },
@@ -5454,7 +5472,7 @@
       "full_name": "scikit-bio/scikit-bio",
       "url": "https://github.com/scikit-bio/scikit-bio",
       "desc": "scikit-bio: a community-driven Python library for bioinformatics, providing versatile data structures, algorithms and educational resources.",
-      "stars": 1270,
+      "stars": 1273,
       "lang": "Python",
       "topics": [
         "bioinformatics",
@@ -5464,7 +5482,7 @@
         "microbiome",
         "multivariate-analysis"
       ],
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Bioinformatics"
     },
@@ -5472,7 +5490,7 @@
       "full_name": "a-r-j/graphein",
       "url": "https://github.com/a-r-j/graphein",
       "desc": "Protein Graph Library",
-      "stars": 1211,
+      "stars": 1212,
       "lang": "Jupyter Notebook",
       "topics": [
         "bioinformatics",
@@ -5482,7 +5500,7 @@
         "drug-discovery",
         "gene-regulatory-networks"
       ],
-      "pushed": "2026-12-06",
+      "pushed": "2026-12-15",
       "archived": false,
       "task": "Bioinformatics"
     },
@@ -5490,7 +5508,7 @@
       "full_name": "biotite-dev/biotite",
       "url": "https://github.com/biotite-dev/biotite",
       "desc": "A comprehensive library for computational molecular biology",
-      "stars": 992,
+      "stars": 993,
       "lang": "Python",
       "topics": [
         "bioinformatics",
@@ -5499,7 +5517,7 @@
         "sequence-analysis",
         "structural-biology"
       ],
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Bioinformatics"
     },
@@ -5517,7 +5535,7 @@
         "pfam",
         "proteomics"
       ],
-      "pushed": "2026-09-10",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Bioinformatics"
     },
@@ -5543,7 +5561,7 @@
       "full_name": "JiaShun-Xiao/BLAST-bioinfor-tool",
       "url": "https://github.com/JiaShun-Xiao/BLAST-bioinfor-tool",
       "desc": "Python implementation of Basic Local Alignment Search Tool (BLAST) , which is the core algorithm in sequence alignment for genomes.",
-      "stars": 77,
+      "stars": 78,
       "lang": "Python",
       "topics": [],
       "pushed": "2023-10-13",
@@ -5583,7 +5601,7 @@
       "full_name": "CMU-SAFARI/SneakySnake",
       "url": "https://github.com/CMU-SAFARI/SneakySnake",
       "desc": "SneakySnake:snake: is the first and the only pre-alignment filtering algorithm that works efficiently and fast on modern CPU, FPGA, and GPU architectures. It greatly (by more than two orders of magnitude) expedites seque",
-      "stars": 57,
+      "stars": 58,
       "lang": "VHDL",
       "topics": [
         "edlib",
@@ -5673,7 +5691,7 @@
       "full_name": "recastnavigation/recastnavigation",
       "url": "https://github.com/recastnavigation/recastnavigation",
       "desc": "Industry-standard navigation-mesh toolset for games",
-      "stars": 8722,
+      "stars": 8858,
       "lang": "C++",
       "topics": [
         "ai",
@@ -5691,7 +5709,7 @@
       "full_name": "WhiteTowerAI/ohmygame",
       "url": "https://github.com/WhiteTowerAI/ohmygame",
       "desc": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
-      "stars": 6333,
+      "stars": 6594,
       "lang": "TypeScript",
       "topics": [
         "ai-coding",
@@ -5701,7 +5719,7 @@
         "ai-game-development",
         "ai-image"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Game AI"
     },
@@ -5709,7 +5727,7 @@
       "full_name": "kwai/DouZero",
       "url": "https://github.com/kwai/DouZero",
       "desc": "[ICML 2021] DouZero: Mastering DouDizhu with Self-Play Deep Reinforcement Learning | 斗地主AI",
-      "stars": 4707,
+      "stars": 4709,
       "lang": "Python",
       "topics": [
         "doudizhu",
@@ -5725,7 +5743,7 @@
       "full_name": "tomlooman/ActionRoguelike",
       "url": "https://github.com/tomlooman/ActionRoguelike",
       "desc": "Project Orion - Co-op Action Roguelike in Unreal Engine C++",
-      "stars": 4693,
+      "stars": 4697,
       "lang": "C++",
       "topics": [
         "c-plus-plus",
@@ -5735,7 +5753,7 @@
         "game-ai",
         "game-development"
       ],
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-15",
       "archived": false,
       "task": "Game AI"
     },
@@ -5743,7 +5761,7 @@
       "full_name": "BehaviorTree/BehaviorTree.CPP",
       "url": "https://github.com/BehaviorTree/BehaviorTree.CPP",
       "desc": "Behavior Trees Library in C++. Batteries included.",
-      "stars": 4336,
+      "stars": 4344,
       "lang": "C++",
       "topics": [
         "ai",
@@ -5761,7 +5779,7 @@
       "full_name": "datamllab/rlcard",
       "url": "https://github.com/datamllab/rlcard",
       "desc": "Reinforcement Learning / AI Bots in Card (Poker) Games - Blackjack, Leduc, Texas, DouDizhu, Mahjong, UNO.",
-      "stars": 3592,
+      "stars": 3598,
       "lang": "Python",
       "topics": [
         "ai",
@@ -5779,7 +5797,7 @@
       "full_name": "Tencent/behaviac",
       "url": "https://github.com/Tencent/behaviac",
       "desc": "behaviac is a framework of the game AI development, and it also can be used as a rapid game prototype design tool. behaviac supports the behavior tree, finite state machine and hierarchical task network(BT, FSM, HTN)",
-      "stars": 3053,
+      "stars": 3055,
       "lang": "C#",
       "topics": [
         "behavior-tree",
@@ -5797,7 +5815,7 @@
       "full_name": "google-deepmind/mctx",
       "url": "https://github.com/google-deepmind/mctx",
       "desc": "Monte Carlo tree search in JAX",
-      "stars": 2691,
+      "stars": 2694,
       "lang": "Python",
       "topics": [
         "jax",
@@ -5828,7 +5846,7 @@
       "full_name": "RainBowLuoCS/Gamer",
       "url": "https://github.com/RainBowLuoCS/Gamer",
       "desc": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agents",
-      "stars": 1767,
+      "stars": 1747,
       "lang": null,
       "topics": [
         "continual-pretraining",
@@ -5864,7 +5882,7 @@
       "full_name": "YGYOOO/WorldX",
       "url": "https://github.com/YGYOOO/WorldX",
       "desc": "One sentence creates an AI-driven world — generate maps, characters, and watch stories emerge on their own. 一句话生成一个AI自主驱动的世界.",
-      "stars": 1664,
+      "stars": 1668,
       "lang": "TypeScript",
       "topics": [
         "agent",
@@ -5882,7 +5900,7 @@
       "full_name": "Equim-chan/Mortal",
       "url": "https://github.com/Equim-chan/Mortal",
       "desc": "🚀🀄️ A fast and strong AI for riichi mahjong, powered by Rust and deep reinforcement learning.",
-      "stars": 1643,
+      "stars": 1652,
       "lang": "Rust",
       "topics": [
         "ai",
@@ -5900,7 +5918,7 @@
       "full_name": "Mugen87/yuka",
       "url": "https://github.com/Mugen87/yuka",
       "desc": "JavaScript library for developing Game AI.",
-      "stars": 1471,
+      "stars": 1478,
       "lang": "JavaScript",
       "topics": [
         "ai",
@@ -5934,7 +5952,7 @@
       "full_name": "int8/monte-carlo-tree-search",
       "url": "https://github.com/int8/monte-carlo-tree-search",
       "desc": "Monte carlo tree search in python ",
-      "stars": 626,
+      "stars": 627,
       "lang": "Python",
       "topics": [],
       "pushed": "2022-07-02",
@@ -5971,7 +5989,7 @@
       "full_name": "meshula/OpenSteer",
       "url": "https://github.com/meshula/OpenSteer",
       "desc": "OpenSteer is a C++ library to help build steering behaviors for autonomous characters in games and animation.",
-      "stars": 376,
+      "stars": 377,
       "lang": "C++",
       "topics": [
         "agent",
@@ -5989,7 +6007,7 @@
       "full_name": "miccol/ROS-Behavior-Tree",
       "url": "https://github.com/miccol/ROS-Behavior-Tree",
       "desc": "Behavior Trees Library for ROS (Robot Operating System). In C++ and python ",
-      "stars": 368,
+      "stars": 367,
       "lang": "C++",
       "topics": [
         "behavior-tree",
@@ -6119,7 +6137,7 @@
       "full_name": "krukah/robopoker",
       "url": "https://github.com/krukah/robopoker",
       "desc": "Everything you could wish for in a library called RoboPoker. Full suite of data structures, algorithms, solvers, ML models, and more.",
-      "stars": 239,
+      "stars": 240,
       "lang": "Rust",
       "topics": [
         "ai",
@@ -6129,7 +6147,7 @@
         "counterfactual-regret-minimization",
         "earth-movers-distance"
       ],
-      "pushed": "2026-10-28",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Game AI"
     },
@@ -6161,7 +6179,7 @@
       "full_name": "liabru/matter-js",
       "url": "https://github.com/liabru/matter-js",
       "desc": "a 2D rigid body physics engine for the web ▲● ■",
-      "stars": 18766,
+      "stars": 18800,
       "lang": "JavaScript",
       "topics": [
         "canvas",
@@ -6179,10 +6197,10 @@
       "full_name": "erincatto/box2d",
       "url": "https://github.com/erincatto/box2d",
       "desc": "Box2D is a 2D physics engine for games",
-      "stars": 10563,
+      "stars": 10581,
       "lang": "C",
       "topics": [],
-      "pushed": "2026-12-08",
+      "pushed": "2026-12-19",
       "archived": false,
       "task": "Physics"
     },
@@ -6190,10 +6208,10 @@
       "full_name": "erincatto/box3d",
       "url": "https://github.com/erincatto/box3d",
       "desc": "Box3D is a 3D physics engine for games",
-      "stars": 6899,
+      "stars": 6930,
       "lang": "C",
       "topics": [],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Physics"
     },
@@ -6201,7 +6219,7 @@
       "full_name": "dimforge/rapier",
       "url": "https://github.com/dimforge/rapier",
       "desc": "2D and 3D physics engines focused on performance.",
-      "stars": 6309,
+      "stars": 6416,
       "lang": "Rust",
       "topics": [],
       "pushed": "2026-11-01",
@@ -6212,7 +6230,7 @@
       "full_name": "newton-physics/newton",
       "url": "https://github.com/newton-physics/newton",
       "desc": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
-      "stars": 6141,
+      "stars": 6211,
       "lang": "Python",
       "topics": [
         "newton-physics",
@@ -6220,7 +6238,7 @@
         "physics-simulation",
         "robotics"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-21",
       "archived": false,
       "task": "Physics"
     },
@@ -6228,7 +6246,7 @@
       "full_name": "piqnt/planck.js",
       "url": "https://github.com/piqnt/planck.js",
       "desc": "2D JavaScript Physics Engine",
-      "stars": 5329,
+      "stars": 5336,
       "lang": "TypeScript",
       "topics": [
         "2d",
@@ -6246,7 +6264,7 @@
       "full_name": "schteppe/cannon.js",
       "url": "https://github.com/schteppe/cannon.js",
       "desc": "A lightweight 3D physics engine written in JavaScript.",
-      "stars": 5013,
+      "stars": 5015,
       "lang": "JavaScript",
       "topics": [
         "javascript",
@@ -6260,7 +6278,7 @@
       "full_name": "DanielMartinus/Konfetti",
       "url": "https://github.com/DanielMartinus/Konfetti",
       "desc": "Celebrate more with this lightweight confetti particle system 🎊",
-      "stars": 3392,
+      "stars": 3393,
       "lang": "Kotlin",
       "topics": [
         "android",
@@ -6278,7 +6296,7 @@
       "full_name": "drawcall/Proton",
       "url": "https://github.com/drawcall/Proton",
       "desc": "Javascript particle animation library",
-      "stars": 2604,
+      "stars": 2607,
       "lang": "JavaScript",
       "topics": [
         "canvas",
@@ -6296,7 +6314,7 @@
       "full_name": "jinatonic/confetti",
       "url": "https://github.com/jinatonic/confetti",
       "desc": "An Android particle system library for displaying confetti!",
-      "stars": 1296,
+      "stars": 1295,
       "lang": "Java",
       "topics": [
         "android",
@@ -6339,9 +6357,27 @@
         "agents",
         "cellular-automata"
       ],
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "ABM"
+    },
+    {
+      "full_name": "rockbite/talos",
+      "url": "https://github.com/rockbite/talos",
+      "desc": "Talos Particle Engine",
+      "stars": 470,
+      "lang": "Java",
+      "topics": [
+        "game-development",
+        "java",
+        "jvm",
+        "libgdx",
+        "particle-editor",
+        "particle-system"
+      ],
+      "pushed": "2026-08-18",
+      "archived": false,
+      "task": "Simulation"
     },
     {
       "full_name": "glotzerlab/hoomd-blue",
@@ -6357,25 +6393,7 @@
         "hard-particle",
         "hoomd-blue"
       ],
-      "pushed": "2026-12-14",
-      "archived": false,
-      "task": "Simulation"
-    },
-    {
-      "full_name": "rockbite/talos",
-      "url": "https://github.com/rockbite/talos",
-      "desc": "Talos Particle Engine",
-      "stars": 460,
-      "lang": "Java",
-      "topics": [
-        "game-development",
-        "java",
-        "jvm",
-        "libgdx",
-        "particle-editor",
-        "particle-system"
-      ],
-      "pushed": "2026-08-18",
+      "pushed": "2026-12-18",
       "archived": false,
       "task": "Simulation"
     },
@@ -6422,7 +6440,7 @@
         "complex-systems",
         "cuda"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "archived": false,
       "task": "ABM"
     }
@@ -6432,7 +6450,7 @@
       "full_name": "algorithm-visualizer/algorithm-visualizer",
       "url": "https://github.com/algorithm-visualizer/algorithm-visualizer",
       "desc": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code",
-      "stars": 49747,
+      "stars": 49833,
       "lang": "JavaScript",
       "topics": [
         "algorithm",
@@ -6448,7 +6466,7 @@
       "full_name": "AtsushiSakai/PythonRobotics",
       "url": "https://github.com/AtsushiSakai/PythonRobotics",
       "desc": "Python sample codes and textbook for robotics algorithms.",
-      "stars": 31116,
+      "stars": 31161,
       "lang": "Python",
       "topics": [
         "algorithm",
@@ -6466,7 +6484,7 @@
       "full_name": "kodecocodes/swift-algorithm-club",
       "url": "https://github.com/kodecocodes/swift-algorithm-club",
       "desc": "Algorithms and data structures in Swift, with explanations!",
-      "stars": 29040,
+      "stars": 29045,
       "lang": "Swift",
       "topics": [
         "algorithms",
@@ -6481,7 +6499,7 @@
       "full_name": "TheAlgorithms/Rust",
       "url": "https://github.com/TheAlgorithms/Rust",
       "desc": " All Algorithms implemented in Rust ",
-      "stars": 26273,
+      "stars": 26291,
       "lang": "Rust",
       "topics": [
         "algorithms",
@@ -6498,7 +6516,7 @@
       "full_name": "tayllan/awesome-algorithms",
       "url": "https://github.com/tayllan/awesome-algorithms",
       "desc": "A curated list of awesome places to learn and/or practice algorithms.",
-      "stars": 25691,
+      "stars": 25700,
       "lang": null,
       "topics": [],
       "pushed": "2026-12-11",
@@ -6509,7 +6527,7 @@
       "full_name": "keon/algorithms",
       "url": "https://github.com/keon/algorithms",
       "desc": "Minimal examples of data structures and algorithms in Python",
-      "stars": 25595,
+      "stars": 25597,
       "lang": "Python",
       "topics": [
         "algorithm",
@@ -6519,7 +6537,7 @@
         "graph",
         "python"
       ],
-      "pushed": "2026-09-25",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Multi"
     },
@@ -6527,7 +6545,7 @@
       "full_name": "trekhleb/homemade-machine-learning",
       "url": "https://github.com/trekhleb/homemade-machine-learning",
       "desc": "🤖 Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained",
-      "stars": 24884,
+      "stars": 24878,
       "lang": "Jupyter Notebook",
       "topics": [
         "algorithm",
@@ -6545,7 +6563,7 @@
       "full_name": "TheAlgorithms/C",
       "url": "https://github.com/TheAlgorithms/C",
       "desc": "Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C for educational purposes.",
-      "stars": 22719,
+      "stars": 22726,
       "lang": "C",
       "topics": [
         "algorithm-challenges",
@@ -6563,7 +6581,7 @@
       "full_name": "lnishan/awesome-competitive-programming",
       "url": "https://github.com/lnishan/awesome-competitive-programming",
       "desc": ":gem: A curated list of awesome Competitive Programming, Algorithm and Data Structure resources",
-      "stars": 14445,
+      "stars": 14447,
       "lang": null,
       "topics": [
         "algorithm",
@@ -6592,7 +6610,7 @@
       "full_name": "EndlessCheng/codeforces-go",
       "url": "https://github.com/EndlessCheng/codeforces-go",
       "desc": "算法竞赛模板库 by 灵茶山艾府 💭💡🎈",
-      "stars": 8838,
+      "stars": 8843,
       "lang": "Go",
       "topics": [
         "acm-icpc",
@@ -6602,7 +6620,7 @@
         "codeforces-go",
         "codeforces-golang"
       ],
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-20",
       "archived": false,
       "task": "Multi"
     },
@@ -6610,7 +6628,7 @@
       "full_name": "TheAlgorithms/C-Sharp",
       "url": "https://github.com/TheAlgorithms/C-Sharp",
       "desc": "All algorithms implemented in C#.",
-      "stars": 8228,
+      "stars": 8229,
       "lang": "C#",
       "topics": [
         "algorithm",
@@ -6620,7 +6638,7 @@
         "data-structures",
         "hacktoberfest"
       ],
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-17",
       "archived": false,
       "task": "Multi"
     },
@@ -6628,7 +6646,7 @@
       "full_name": "apple/swift-algorithms",
       "url": "https://github.com/apple/swift-algorithms",
       "desc": "Commonly used sequence and collection algorithms for Swift",
-      "stars": 6343,
+      "stars": 6346,
       "lang": "Swift",
       "topics": [
         "algorithm",
